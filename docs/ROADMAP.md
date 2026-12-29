@@ -1,0 +1,2208 @@
+# Suggested topics for the 45 days (Wed 30 Dec 2026 → Fri 12 Feb 2027)
+
+**These are suggestions only.** The app fixes the time and subject of each block; you choose the topic.
+
+_Generated from `src/data/plan.ts` — run `npm run roadmap` after editing the plan._
+
+Every day also has a 20-min warm-up (7:40 AM).
+
+| Day | Date | Theme | Study hours |
+|---|---|---|---|
+| 1 | Wed, 30 Dec | Your study day | 8 |
+| 2 | Thu, 31 Dec | Your study day | 8 |
+| 3 | Fri, 1 Jan | Your study day | 8 |
+| 4 | Sat, 2 Jan | Your study day | 8 |
+| 5 | Sun, 3 Jan | Sunday: week 1 surprise test & reset | 3.5 |
+| 6 | Mon, 4 Jan | Your study day | 8.5 |
+| 7 | Tue, 5 Jan | Your study day | 8.5 |
+| 8 | Wed, 6 Jan | Your study day | 8.5 |
+| 9 | Thu, 7 Jan | Your study day | 8.5 |
+| 10 | Fri, 8 Jan | Your study day | 9 |
+| 11 | Sat, 9 Jan | Your study day | 9 |
+| 12 | Sun, 10 Jan | Sunday: week 2 surprise test & reset | 4 |
+| 13 | Mon, 11 Jan | Your study day | 9 |
+| 14 | Tue, 12 Jan | Your study day | 9 |
+| 15 | Wed, 13 Jan | Your study day | 9.5 |
+| 16 | Thu, 14 Jan | Your study day | 9.5 |
+| 17 | Fri, 15 Jan | Your study day | 9.5 |
+| 18 | Sat, 16 Jan | Your study day | 9.5 |
+| 19 | Sun, 17 Jan | Sunday: week 3 surprise test & reset | 4 |
+| 20 | Mon, 18 Jan | Your study day | 10 |
+| 21 | Tue, 19 Jan | Your study day | 10 |
+| 22 | Wed, 20 Jan | Your study day | 10 |
+| 23 | Thu, 21 Jan | Your study day | 10 |
+| 24 | Fri, 22 Jan | Your study day | 10 |
+| 25 | Sat, 23 Jan | Your study day | 10 |
+| 26 | Sun, 24 Jan | Sunday: week 4 surprise test & reset | 4 |
+| 27 | Mon, 25 Jan | Your study day | 10 |
+| 28 | Tue, 26 Jan | Your study day | 10 |
+| 29 | Wed, 27 Jan | Your study day | 10 |
+| 30 | Thu, 28 Jan | Your study day | 10 |
+| 31 | Fri, 29 Jan | Your study day | 10 |
+| 32 | Sat, 30 Jan | Your study day | 10 |
+| 33 | Sun, 31 Jan | Sunday: week 5 surprise test & reset | 4 |
+| 34 | Mon, 1 Feb | Your study day | 10 |
+| 35 | Tue, 2 Feb | Your study day | 10 |
+| 36 | Wed, 3 Feb | Your study day | 10 |
+| 37 | Thu, 4 Feb | Your study day | 10 |
+| 38 | Fri, 5 Feb | Your study day | 10 |
+| 39 | Sat, 6 Feb | Your study day | 10 |
+| 40 | Sun, 7 Feb | Sunday: week 6 surprise test & reset | 4 |
+| 41 | Mon, 8 Feb | Your study day | 9 |
+| 42 | Tue, 9 Feb | Review & mock day 1: DSA, LLD & patterns | 8 |
+| 43 | Wed, 10 Feb | Review & mock day 2: system design, AI, .NET & cloud | 8 |
+| 44 | Thu, 11 Feb | Review & mock day 3: full interview loop | 8 |
+| 45 | Fri, 12 Feb | Final assessment & the road ahead | 5 |
+
+**Total: 381.5 focused study hours.**
+
+### Day 1 — Wed, 30 Dec — Your study day (8 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Tell me about yourself." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Arrays & hashing** _(Arrays & Hashing)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: Dictionary/HashSet lookups, counting arrays, prefix products. Revise Big-O of C# collections (List, Dictionary, SortedDictionary, Stack, Queue, PriorityQueue).
+  - [ ] Solve: Contains Duplicate (LC 217)
+  - [ ] Solve: Valid Anagram (LC 242)
+  - [ ] Solve: Two Sum (LC 1)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Arrays & hashing** _(Arrays & Hashing)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Group Anagrams (LC 49)
+  - [ ] Solve: Top K Frequent Elements (LC 347)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Arrays & hashing** _(Arrays & Hashing)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Encode and Decode Strings (LC 271)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · Behavioral · **High-impact scenario #1 (STAR)** — write ≥150 chars
+  - [ ] Situation & task in 3 lines
+  - [ ] Your actions (use "I")
+  - [ ] Result with numbers
+  - ✍️ Write your most impactful project from your last role in STAR form. Quantify the result. (This feeds LLD case study #1.)
+- **11:30 AM–12:30 PM** · Planning · **Define goals & goal-based steps** — write ≥150 chars
+  - [ ] List 10 target companies (global product companies) and the role level at each
+  - [ ] Write 6 weekly milestones (one per Sunday until 12 Feb)
+  - [ ] Put the goal sheet where you can see it every morning
+  - ✍️ Write your 45-day outcome: target role (Staff Engineer), 10 global companies, target CTC, and what "Top 1%" means to you in measurable terms.
+- **12:30 PM–1:30 PM** · System Design · **Alex Xu Vol 1 · Ch 1: Scale from zero to millions of users** _(SD Fundamentals: Scale, Latency, CAP)_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+  - [ ] List the 8 building blocks: stateless web tier, LB, DB replication, cache, CDN, sharding, message queue, multi-DC
+- **2:30 PM–3:30 PM** · Principles & Patterns · **Principles: DRY, KISS, YAGNI, SoC, Law of Demeter** _(DRY, KISS, YAGNI & clean-code principles)_ — quiz 4/5
+  - [ ] What DRY really means (knowledge, not text); KISS and YAGNI with one example each from your past code
+  - [ ] Separation of concerns, "tell, don’t ask", spot a.B().C().D() chains
+  - [ ] Composition over inheritance: rewrite one inheritance example in C#
+- **3:30 PM–4:30 PM** · Azure · **AZ-900: Cloud concepts** _(AZ-900: Cloud Concepts)_ — quiz 4/5
+  - [ ] MS Learn AZ-900 path, part 1: cloud concepts
+  - [ ] Shared responsibility, IaaS/PaaS/SaaS, CapEx vs OpEx
+  - [ ] Make a one-page summary
+- **4:30 PM–5:00 PM** · English · **English: 2-minute self-introduction** — write ≥150 chars
+  - [ ] Draft
+  - [ ] Read aloud
+  - [ ] Record and note 2 improvements
+  - ✍️ Write your 2-minute "Tell me about yourself" (present → past → why next role). Then record it once on your phone.
+- **5:00 PM–5:30 PM** · English · **Spoken English book: practice #1** — write ≥150 chars
+  - [ ] Record yourself
+  - [ ] Repeat the 3 hardest sentences five times
+  - ✍️ Do one exercise from your Practice Oriented Spoken English book aloud. Write 5 new sentences from it that you could use in an interview.
+
+### Day 2 — Thu, 31 Dec — Your study day (8 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Describe your last product and your role in it." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Arrays & hashing** _(Arrays & Hashing)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Product of Array Except Self (LC 238)
+  - [ ] Solve: Valid Sudoku (LC 36)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–9:30 AM** · DSA (C#) · **DSA: Arrays & hashing** _(Arrays & Hashing)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Longest Consecutive Sequence (LC 128)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:30 AM–10:30 AM** · DSA (C#) · **DSA: Two pointers** _(Two Pointers)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: opposite-end pointers on sorted input, fast/slow, skip duplicates.
+  - [ ] Solve: Valid Palindrome (LC 125)
+  - [ ] Solve: Two Sum II (LC 167)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **11:30 AM–12:30 PM** · System Design · **Alex Xu Vol 1 · Ch 2: Back-of-the-envelope estimation** _(Back-of-the-Envelope Estimation)_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Memorise powers of 2/10, latency numbers, seconds/day, QPS conversions
+  - [ ] Estimate QPS + storage for an insurance claims platform (claims/day, docs/day)
+- **12:30 PM–1:30 PM** · Principles & Patterns · **SOLID in C# (S, O, L, I, D)** _(SOLID principles in C#)_ — quiz 4/5
+  - [ ] SRP: split a PolicyService that rates, emails and renders PDFs; OCP: replace a switch with IPremiumRule
+  - [ ] LSP: Square/Rectangle smell; ISP: split a fat IRepository
+  - [ ] DIP vs DI with ASP.NET Core — write the C# code
+- **2:30 PM–3:30 PM** · Microservices · **Microservices: finding service boundaries** _(Microservices with .NET: boundaries & communication)_ — quiz 4/5
+  - [ ] Bounded contexts for policy, claims, billing and documents
+  - [ ] When a modular monolith is the better answer
+  - [ ] Draw the boundaries of your last product and mark one you would change
+- **3:30 PM–4:30 PM** · .NET · **.NET runtime: CLR, GC, memory** _(.NET Runtime: CLR, GC, Memory)_ — quiz 4/5
+  - [ ] GC generations, LOH, Server vs Workstation GC
+  - [ ] Value vs reference types, boxing, Span<T>
+  - [ ] IDisposable patterns and common memory leaks
+- **4:30 PM–5:00 PM** · EQ & Resilience · **Emotional regulation: the STOP technique** _(Emotional Intelligence, Focus & Resilience)_ — quiz 4/5
+  - [ ] Learn STOP (Stop, Take a breath, Observe, Proceed)
+  - [ ] List your top 3 triggers (privately)
+  - [ ] Decide your personal "pause signal"
+- **5:00 PM–5:30 PM** · Behavioral · **High-impact scenario #2 (STAR)** — write ≥150 chars
+  - ✍️ Your second high-impact scenario: a production incident or hard technical problem you solved. STAR with numbers. (This feeds LLD case study #2.)
+
+### Day 3 — Fri, 1 Jan — Your study day (8 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Why are you looking for a new role now?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Two pointers** _(Two Pointers)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: 3Sum (LC 15)
+  - [ ] Solve: Container With Most Water (LC 11)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Two pointers** _(Two Pointers)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Trapping Rain Water (LC 42)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–11:00 AM** · DSA (C#) · **DSA: Stack** _(Stacks, Queues & Monotonic Stack)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: stack for matching/undo, monotonic stack for "next greater", Stack<T> and LinkedList<T> in C#.
+  - [ ] Solve: Valid Parentheses (LC 20)
+  - [ ] Solve: Min Stack (LC 155)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **11:30 AM–12:30 PM** · System Design · **Alex Xu Vol 1 · Ch 3: A framework for system design interviews** _(Staff-Level Design: Trade-offs & Leadership)_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Learn the 4 steps: scope → high-level design → deep dive → wrap-up, with time boxes
+  - [ ] Write your own 1-page checklist you will use in every mock
+- **12:30 PM–1:30 PM** · LLD · **OOP & the LLD interview structure** _(SOLID & OOP Principles)_ — quiz 4/5
+  - [ ] Encapsulation, abstraction, polymorphism with C# examples
+  - [ ] LLD interview flow: requirements → entities → relationships → interfaces → code → extensibility
+  - [ ] Practise on a tiny problem: a parking ticket printer
+- **2:30 PM–3:00 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **3:00 PM–4:00 PM** · Azure · **AZ-900: compute & networking** _(AZ-900: Core Services (Compute, Network, Storage, Identity))_ — quiz 4/5
+  - [ ] Regions, region pairs, availability zones, resource hierarchy
+  - [ ] VMs, App Service, Functions, containers
+  - [ ] VNet, VPN Gateway, ExpressRoute, DNS
+- **4:00 PM–4:30 PM** · English · **English: explain your last project in 90 seconds** — write ≥150 chars
+  - [ ] Draft
+  - [ ] Remove regional phrases ("do the needful", "revert")
+  - [ ] Record once
+  - ✍️ Write a 90-second explanation of your last product (domain, architecture, your role, impact) in simple English.
+- **4:30 PM–5:30 PM** · Behavioral · **Case study write-up #1** — write ≥150 chars
+  - [ ] Draw the architecture before and after
+  - [ ] Write 3 hard follow-up questions and your answers
+  - [ ] Tell it aloud in 5 minutes
+  - ✍️ Turn high-impact scenario #1 into a one-page case study: context, constraints, your options, the decision and why, design patterns used, challenges as lead/architect, result with numbers. Keep client and company names out.
+
+### Day 4 — Sat, 2 Jan — Your study day (8 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "What is the hardest technical problem you have solved?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Stack** _(Stacks, Queues & Monotonic Stack)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Evaluate Reverse Polish Notation (LC 150)
+  - [ ] Solve: Generate Parentheses (LC 22)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Stack** _(Stacks, Queues & Monotonic Stack)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Daily Temperatures (LC 739)
+  - [ ] Solve: Car Fleet (LC 853)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Binary search** _(Binary Search)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: lo/hi invariants, search on the answer space, rotated arrays.
+  - [ ] Solve: Binary Search (LC 704)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **11:30 AM–12:30 PM** · Principles & Patterns · **Head First DP · Ch 1: Intro to Design Patterns — Strategy** _(Behavioral patterns: Strategy, Observer, Command, State)_ — quiz 4/5
+  - [ ] Read chapter 1 (SimUDuck)
+  - [ ] C# exercise: IFlyBehavior/IQuackBehavior, then IPremiumCalculator per insurance product
+  - [ ] Write the 3 design principles from the chapter in your own words
+- **12:30 PM–1:30 PM** · System Design · **Caching deep dive** _(Caching)_ — quiz 4/5
+  - [ ] Cache-aside, write-through, write-back; eviction LRU/LFU, TTL
+  - [ ] Stampede protection, hot keys, CDN
+  - [ ] Where you would cache in your last product and why
+- **2:30 PM–3:30 PM** · Microservices · **Microservices: REST, gRPC or messaging?** _(Microservices with .NET: boundaries & communication)_ — quiz 4/5
+  - [ ] Sync vs async, and what it does to availability
+  - [ ] Build a minimal gRPC service and call it from an ASP.NET Core API
+  - [ ] Event contracts and versioning
+- **3:30 PM–4:30 PM** · .NET · **async/await deep dive** _(async/await & Tasks)_ — quiz 4/5
+  - [ ] How await works (state machine, continuations)
+  - [ ] Deadlocks with .Result, ConfigureAwait, async void
+  - [ ] Task.WhenAll, ValueTask, CancellationToken
+- **4:30 PM–5:30 PM** · Open block · **Your topic** — choose your topic, then quiz or summary
+  - [ ] Choose the topic you prepared
+  - [ ] Study with the book closed for the last 15 minutes: explain it aloud
+  - [ ] Take the quiz, or write a summary if the topic has no question bank
+
+### Day 5 — Sun, 3 Jan — Sunday: week 1 surprise test & reset (3.5 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Tell me about a production incident you handled." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–8:30 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **8:30 AM–9:30 AM** · Tests · **Week 1 surprise test** — surprise test
+  - [ ] 20 questions from everything you studied this week
+  - [ ] No notes, no phone, one sitting
+  - [ ] Questions are hidden until you start
+- **9:30 AM–10:00 AM** · Tests · **Feedback review: study every wrong answer** — write ≥150 chars
+  - [ ] Open the test feedback page
+  - [ ] Re-read the explanation and your notes for each miss
+  - [ ] Write the corrected idea in your own words
+  - ✍️ For each wrong answer in the surprise test: why you chose it, why the right answer is right, and the rule you will remember.
+- **10:00 AM–10:30 AM** · Spaced Review · **Weak-topic re-study** — quiz 4/5
+  - [ ] The app picks your weakest module of the week
+  - [ ] Re-study it from your notes and the linked resources
+  - [ ] Pass its quiz
+- **10:30 AM–11:00 AM** · EQ & Resilience · **Weekly retrospective** — write ≥150 chars
+  - [ ] Look at your streak, XP and habit points
+  - [ ] Be honest, not harsh
+  - ✍️ What went well this week? What did not? Focus rating (1-10), consistency, heated or impulsive moments and what triggered them, one change for next week.
+- **11:30 AM–12:00 PM** · EQ & Resilience · **Weekly trigger review** — write ≥150 chars
+  - [ ] Open the Journal tab and read 7 days of trigger notes
+  - [ ] Count the days you paused before reacting
+  - [ ] Pick one trigger and one concrete response for next week
+  - ✍️ Read this week’s trigger log and "paused before reacting" checks. Which trigger came up most? What did you do, what will you do next time, and what is your one trigger to work on this week?
+
+---
+
+## Week 2
+
+### Day 6 — Mon, 4 Jan — Your study day (8.5 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How do you mentor junior engineers?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Stack** _(Stacks, Queues & Monotonic Stack)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Largest Rectangle in Histogram (LC 84)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Binary search** _(Binary Search)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Search a 2D Matrix (LC 74)
+  - [ ] Solve: Koko Eating Bananas (LC 875)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Binary search** _(Binary Search)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Find Minimum in Rotated Sorted Array (LC 153)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **11:30 AM–12:30 PM** · System Design · **Scaler system design session #1** — write ≥150 chars
+  - [ ] Watch at 1.25× with notes
+  - [ ] Write takeaways in your own words
+  - [ ] Add one diagram to your learning notes
+  - ✍️ Watch one Scaler system design recording (caching or databases). Write 3 takeaways, 1 thing that differs from Alex Xu, and 1 question you still have.
+- **12:30 PM–1:30 PM** · System Design · **Databases: SQL vs NoSQL, replication, sharding** _(Databases: SQL/NoSQL, Sharding, Replication)_ — quiz 4/5
+  - [ ] When SQL vs NoSQL
+  - [ ] Replication (leader/follower, lag), quorum
+  - [ ] Sharding keys, indexes, isolation anomalies
+- **2:30 PM–3:00 PM** · Behavioral · **High-impact scenario #3 (STAR)** — write ≥150 chars
+  - ✍️ Third scenario: a time you led people or influenced a decision without authority. STAR with numbers. (This feeds LLD case study #3.)
+- **3:00 PM–3:30 PM** · AI / Agents / MCP · **LLM basics: tokens & prompting** _(LLM Basics: Tokens, Embeddings, Prompting)_ — quiz 4/5
+  - [ ] Tokens, context window, temperature
+  - [ ] System prompt, few-shot, structured output
+- **3:30 PM–4:00 PM** · Behavioral · **High-impact scenario #4 (STAR)** — write ≥150 chars
+  - ✍️ Fourth scenario: a failure or mistake, what you learned, and what you changed afterwards.
+- **4:00 PM–4:30 PM** · English · **Spoken English book: practice #2** — write ≥150 chars
+  - [ ] Record yourself
+  - [ ] Repeat the 3 hardest sentences five times
+  - ✍️ Do one exercise from your Practice Oriented Spoken English book aloud. Write 5 new sentences from it that you could use in an interview.
+- **4:30 PM–5:30 PM** · AI / Agents / MCP · **LLM basics: embeddings & hallucination** _(LLM Basics: Tokens, Embeddings, Prompting)_ — quiz 4/5
+  - [ ] Embeddings and cosine similarity
+  - [ ] Why models hallucinate; grounding
+  - [ ] Try 3 prompts with and without examples; compare
+- **6:30 PM–7:00 PM** · English · **English: common mistakes** _(English & Interview Communication)_ — quiz 4/5
+  - [ ] Tenses for experience ("I have worked … for")
+  - [ ] Articles a/an/the
+  - [ ] Replace 5 regional phrases you use
+
+### Day 7 — Tue, 5 Jan — Your study day (8.5 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Explain caching to a non-technical manager." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Binary search** _(Binary Search)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Search in Rotated Sorted Array (LC 33)
+  - [ ] Solve: Time Based Key-Value Store (LC 981)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Binary search** _(Binary Search)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Median of Two Sorted Arrays (LC 4)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Sliding window** _(Sliding Window)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: grow right, shrink left while invalid; frequency maps; monotonic deque.
+  - [ ] Solve: Best Time to Buy and Sell Stock (LC 121)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **11:30 AM–12:30 PM** · Principles & Patterns · **Head First DP · Ch 2: Observer** _(Behavioral patterns: Strategy, Observer, Command, State)_ — quiz 4/5
+  - [ ] Read chapter 2 (Weather station)
+  - [ ] C# exercise: IObservable<T>/IObserver<T> and C# events — claim status notifications
+  - [ ] Memory-leak pitfall: unsubscribe rules
+- **12:30 PM–1:30 PM** · System Design · **Alex Xu Vol 1 · Ch 4: Design a rate limiter** _(Rate limiter & consistent hashing (Xu V1 Ch 4–5))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Token bucket, leaking bucket, fixed/sliding window — trade-offs
+  - [ ] Distributed rate limiting with Redis (race conditions, Lua), rules and headers
+- **2:30 PM–3:30 PM** · System Design · **Timed system design mock #1** _(mixed System Design)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] 45 minutes, aloud, blank page: rate limiter or URL shortener
+  - [ ] 15 minutes: compare with your notes; write the 2 weakest moments
+- **3:30 PM–4:30 PM** · Courses & Projects · **Zeux Innovation Master Class — session** — write ≥150 chars
+  - ✍️ Watch one Zeux master class session. Write 3 key takeaways and 1 idea you will apply in your projects or interviews.
+- **4:30 PM–5:30 PM** · Azure · **AZ-900: storage & identity** _(AZ-900: Core Services (Compute, Network, Storage, Identity))_ — quiz 4/5
+  - [ ] Storage accounts, tiers (hot/cool/cold/archive), redundancy (LRS/ZRS/GRS)
+  - [ ] Microsoft Entra ID, MFA, Conditional Access
+  - [ ] Practice 15 AZ-900 questions
+- **6:30 PM–7:00 PM** · EQ & Resilience · **Focus: deep work rules** _(Emotional Intelligence, Focus & Resilience)_ — quiz 4/5
+  - [ ] Write your 5 deep-work rules (phone away, one tab, 50/10)
+  - [ ] Count distractions in your next study block
+
+### Day 8 — Wed, 6 Jan — Your study day (8.5 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Describe a time you disagreed with your manager." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **Timed set: everything up to binary search** _(mixed DSA (C#))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pick 2 unseen mediums from the patterns so far (LeetCode problem list, random order)
+  - [ ] 25 minutes each, talk aloud as in an interview, no hints
+  - [ ] Write: pattern spotted, mistakes, time taken
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Sliding window** _(Sliding Window)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Longest Substring Without Repeating Characters (LC 3)
+  - [ ] Solve: Longest Repeating Character Replacement (LC 424)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Sliding window** _(Sliding Window)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Permutation in String (LC 567)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · DSA (C#) · **DSA: Linked list** _(Linked Lists)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: dummy head, reverse in place, fast/slow pointers, merge.
+  - [ ] Solve: Reverse Linked List (LC 206)
+  - [ ] Solve: Merge Two Sorted Lists (LC 21)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **11:30 AM–12:30 PM** · System Design · **API design, idempotency & pagination** _(API Design, Rate Limiting, Idempotency)_ — quiz 4/5
+  - [ ] REST vs gRPC, versioning, cursor pagination
+  - [ ] Idempotency keys on payments
+  - [ ] Design the API of your last product properly
+- **12:30 PM–1:30 PM** · Principles & Patterns · **Head First DP · Ch 3: Decorator** _(Structural patterns: Adapter, Decorator, Facade, Proxy)_ — quiz 4/5
+  - [ ] Read chapter 3 (Starbuzz Coffee)
+  - [ ] C# exercise: CachedPolicyRepository and LoggingPolicyRepository decorating IPolicyRepository
+  - [ ] Find decorators in .NET: Stream, DelegatingHandler
+- **2:30 PM–3:30 PM** · System Design · **Alex Xu Vol 1 · Ch 5: Design consistent hashing** _(Rate limiter & consistent hashing (Xu V1 Ch 4–5))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Hash ring, virtual nodes, minimal key movement
+  - [ ] Where it is used: Dynamo, Cassandra, CDNs, sharded caches
+- **3:30 PM–4:00 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **4:00 PM–5:00 PM** · Planning · **Job search #1: resume and LinkedIn for Staff roles** — write ≥150 chars
+  - [ ] Search Staff/Principal roles at global companies (India, remote, relocation)
+  - [ ] Prefer referrals over cold applications
+  - [ ] Update your application list
+  - ✍️ Write what you did in this block: companies, roles, people contacted, next follow-up date.
+- **6:30 PM–7:30 PM** · .NET · **ASP.NET Core internals** _(ASP.NET Core: Middleware, DI, Hosting)_ — quiz 4/5
+  - [ ] Middleware pipeline order, DI lifetimes, captive dependencies
+  - [ ] Options pattern, IHttpClientFactory, BackgroundService
+  - [ ] Health checks, ProblemDetails
+
+### Day 9 — Thu, 7 Jan — Your study day (8.5 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "What does a Staff Engineer do differently from a Tech Lead?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Sliding window** _(Sliding Window)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Minimum Window Substring (LC 76)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Sliding window** _(Sliding Window)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Sliding Window Maximum (LC 239)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Linked list** _(Linked Lists)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Linked List Cycle (LC 141)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **11:30 AM–12:30 PM** · Microservices · **Microservices: resilient HTTP calls in .NET** _(Microservices with .NET: messaging, sagas & resilience)_ — quiz 4/5
+  - [ ] AddStandardResilienceHandler: timeout, retry with jitter, circuit breaker
+  - [ ] Break the downstream service on purpose and watch the behaviour
+  - [ ] List which calls are unsafe to retry
+- **12:30 PM–1:30 PM** · Behavioral · **Revise previous interview preparations** — write ≥150 chars
+  - ✍️ Go through your old interview notes. List: 5 questions you were asked before, which you answered badly, and a better answer for each.
+- **2:30 PM–4:00 PM** · LLD · **LLD #1: Parking lot** _(LLD Case: Parking Lot)_ — quiz 4/5
+  - [ ] Requirements → entities → class diagram
+  - [ ] Pricing strategy, spot allocation, concurrency
+  - [ ] Write the core classes in C#
+- **4:00 PM–5:00 PM** · Open block · **Your topic** — choose your topic, then quiz or summary
+  - [ ] Choose the topic you prepared
+  - [ ] Study with the book closed for the last 15 minutes: explain it aloud
+  - [ ] Take the quiz, or write a summary if the topic has no question bank
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **Azure OpenAI essentials** _(Azure OpenAI / Azure AI Foundry)_ — quiz 4/5
+  - [ ] Create an Azure OpenAI resource and deploy a chat + embedding model (Azure AI Foundry)
+  - [ ] Call it from a .NET console app with managed identity or key
+  - [ ] Note TPM quota, 429 handling, content filters
+
+### Day 10 — Fri, 8 Jan — Your study day (9 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How did you improve the performance of a system?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Linked list** _(Linked Lists)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Reorder List (LC 143)
+  - [ ] Solve: Remove Nth Node From End of List (LC 19)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Linked list** _(Linked Lists)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Copy List with Random Pointer (LC 138)
+  - [ ] Solve: Add Two Numbers (LC 2)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Linked list** _(Linked Lists)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Find the Duplicate Number (LC 287)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **11:30 AM–1:00 PM** · System Design · **Alex Xu Vol 1 · Ch 6: Design a key-value store** _(Key-value store & unique IDs (Xu V1 Ch 6–7))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] CAP choices, partitioning, replication, quorum (N, W, R), vector clocks
+  - [ ] Failure handling: sloppy quorum, hinted handoff, Merkle trees, gossip
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **2:30 PM–4:00 PM** · Principles & Patterns · **Head First DP · Ch 4: The Factory pattern (Factory Method + Abstract Factory)** _(Creational patterns: Singleton, Factory Method, Abstract Factory, Builder)_ — quiz 4/5
+  - [ ] Read chapter 4 (Pizza store)
+  - [ ] C# exercise: ClaimProcessorFactory per product line; abstract factory for a cloud client family (storage, queue, secrets)
+  - [ ] Simple Factory vs Factory Method vs Abstract Factory — one sentence each
+- **4:00 PM–5:00 PM** · System Design · **Alex Xu Vol 1 · Ch 7: Design a unique ID generator in distributed systems** _(Key-value store & unique IDs (Xu V1 Ch 6–7))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] UUID vs ticket server vs Twitter Snowflake
+  - [ ] Clock sync issues; how many IDs per ms per machine
+- **6:30 PM–7:30 PM** · .NET · **EF Core performance** _(EF Core & Data Access Performance)_ — quiz 4/5
+  - [ ] N+1, Include vs projection, AsNoTracking
+  - [ ] Concurrency tokens, ExecuteUpdate/Delete
+  - [ ] IQueryable vs IEnumerable pitfalls
+- **7:30 PM–8:30 PM** · Behavioral · **Case study write-up #2** — write ≥150 chars
+  - [ ] Draw the architecture before and after
+  - [ ] Write 3 hard follow-up questions and your answers
+  - [ ] Tell it aloud in 5 minutes
+  - ✍️ Turn high-impact scenario #2 into a one-page case study: context, constraints, your options, the decision and why, design patterns used, challenges as lead/architect, result with numbers. Keep client and company names out.
+
+### Day 11 — Sat, 9 Jan — Your study day (9 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Explain RAG in simple words." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–8:30 AM** · DSA (C#) · **DSA: Linked list** _(Linked Lists)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: LRU Cache (LC 146)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **8:30 AM–9:30 AM** · DSA (C#) · **DSA: Linked list** _(Linked Lists)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Merge k Sorted Lists (LC 23)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:30 AM–10:30 AM** · DSA (C#) · **DSA: Linked list** _(Linked Lists)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Reverse Nodes in k-Group (LC 25)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **11:30 AM–1:00 PM** · Microservices · **Microservices: outbox and idempotent consumer** _(Microservices with .NET: messaging, sagas & resilience)_ — quiz 4/5
+  - [ ] Outbox table saved in the same EF Core transaction
+  - [ ] BackgroundService relay → Service Bus or RabbitMQ
+  - [ ] Consumer that ignores duplicate message IDs
+- **1:00 PM–1:30 PM** · English · **English: signposting & clarity** _(English & Interview Communication)_ — quiz 4/5
+  - [ ] Practise "First… then… finally…" while explaining Cosmos DB partitioning aloud
+  - [ ] Replace fillers with pauses
+- **2:30 PM–3:30 PM** · System Design · **Distributed consistency: outbox, saga, 2PC, Raft** _(Consistency, Consensus, Sagas & Outbox)_ — quiz 4/5
+  - [ ] Outbox, saga (orchestration vs choreography), 2PC
+  - [ ] Raft in 5 minutes, quorums
+  - [ ] Optimistic concurrency, clock skew
+- **3:30 PM–4:30 PM** · AI / Agents / MCP · **Semantic Kernel: kernel, plugins, function calling** _(Semantic Kernel (.NET))_ — quiz 4/5
+  - [ ] Create a Kernel with Azure OpenAI chat completion
+  - [ ] Write a plugin with 2 [KernelFunction]s (e.g. GetPolicyStatus)
+  - [ ] Enable FunctionChoiceBehavior.Auto() and watch it call your function
+- **4:30 PM–5:30 PM** · Azure · **Azure Cosmos DB fundamentals** _(Azure Cosmos DB)_ — quiz 4/5
+  - [ ] Partition keys, RUs, point reads vs queries
+  - [ ] Consistency levels, change feed
+  - [ ] Model a "Policy + Claims" container and pick a partition key
+- **6:30 PM–7:00 PM** · English · **Spoken English book: practice #3** — write ≥150 chars
+  - [ ] Record yourself
+  - [ ] Repeat the 3 hardest sentences five times
+  - ✍️ Do one exercise from your Practice Oriented Spoken English book aloud. Write 5 new sentences from it that you could use in an interview.
+- **7:00 PM–7:30 PM** · English · **English: clarifying questions** _(English & Interview Communication)_ — quiz 4/5
+  - [ ] Write 10 clarifying questions you would ask in a design interview
+  - [ ] Say them aloud
+
+### Day 12 — Sun, 10 Jan — Sunday: week 2 surprise test & reset (4 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Tell me about a decision you made with incomplete information." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–8:30 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **8:30 AM–9:30 AM** · Tests · **Week 2 surprise test** — surprise test
+  - [ ] 20 questions from everything you studied this week
+  - [ ] No notes, no phone, one sitting
+  - [ ] Questions are hidden until you start
+- **9:30 AM–10:00 AM** · Tests · **Feedback review: study every wrong answer** — write ≥150 chars
+  - [ ] Open the test feedback page
+  - [ ] Re-read the explanation and your notes for each miss
+  - [ ] Write the corrected idea in your own words
+  - ✍️ For each wrong answer in the surprise test: why you chose it, why the right answer is right, and the rule you will remember.
+- **10:00 AM–11:00 AM** · Spaced Review · **Weak-topic re-study** — quiz 4/5
+  - [ ] The app picks your weakest module of the week
+  - [ ] Re-study it from your notes and the linked resources
+  - [ ] Pass its quiz
+- **11:30 AM–12:00 PM** · EQ & Resilience · **Weekly retrospective** — write ≥150 chars
+  - [ ] Look at your streak, XP and habit points
+  - [ ] Be honest, not harsh
+  - ✍️ What went well this week? What did not? Focus rating (1-10), consistency, heated or impulsive moments and what triggered them, one change for next week.
+- **12:00 PM–12:30 PM** · EQ & Resilience · **Weekly trigger review** — write ≥150 chars
+  - [ ] Open the Journal tab and read 7 days of trigger notes
+  - [ ] Count the days you paused before reacting
+  - [ ] Pick one trigger and one concrete response for next week
+  - ✍️ Read this week’s trigger log and "paused before reacting" checks. Which trigger came up most? What did you do, what will you do next time, and what is your one trigger to work on this week?
+
+---
+
+## Week 3
+
+### Day 13 — Mon, 11 Jan — Your study day (9 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How do you handle pressure and tight deadlines?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **Timed set: everything up to linked lists** _(mixed DSA (C#))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pick 2 unseen mediums from the patterns so far (LeetCode problem list, random order)
+  - [ ] 25 minutes each, talk aloud as in an interview, no hints
+  - [ ] Write: pattern spotted, mistakes, time taken
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Trees** _(Binary Trees (DFS/BFS))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: DFS (pre/in/post), BFS level order, return values up the tree, BST bounds.
+  - [ ] Solve: Invert Binary Tree (LC 226)
+  - [ ] Solve: Maximum Depth of Binary Tree (LC 104)
+  - [ ] Solve: Diameter of Binary Tree (LC 543)
+  - [ ] Solve: Balanced Binary Tree (LC 110)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–11:00 AM** · DSA (C#) · **DSA: Trees** _(Binary Trees (DFS/BFS))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Same Tree (LC 100)
+  - [ ] Solve: Subtree of Another Tree (LC 572)
+  - [ ] Solve: Lowest Common Ancestor of a BST (LC 235)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **11:30 AM–12:30 PM** · System Design · **Scaler system design session #2** — write ≥150 chars
+  - [ ] Watch at 1.25× with notes
+  - [ ] Write takeaways in your own words
+  - [ ] Add one diagram to your learning notes
+  - ✍️ Watch one Scaler system design recording (messaging or API design). Write 3 takeaways, 1 thing that differs from Alex Xu, and 1 question you still have.
+- **12:30 PM–1:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **2:30 PM–4:00 PM** · LLD · **LLD #2: LRU cache & rate limiter (C#)** _(LLD Case: LRU Cache & Rate Limiter)_ — quiz 4/5
+  - [ ] Implement LRU (Dictionary + LinkedList<T>) in C#
+  - [ ] Implement token bucket with a pluggable strategy
+  - [ ] Discuss thread safety
+- **4:00 PM–5:00 PM** · AI / Agents / MCP · **Project 1 kickoff: Policy Q&A assistant** _(Semantic Kernel (.NET))_ — quiz 4/5
+  - [ ] Create repo "policy-qa-agent" (.NET + Semantic Kernel + Azure OpenAI)
+  - [ ] Write README: problem, architecture sketch, scope
+  - [ ] Console chat loop with ChatHistory working
+- **5:00 PM–5:30 PM** · AI / Agents / MCP · **Azure AI Search for RAG: index & vectors** _(RAG with Azure AI Search & RAG evaluation)_ — quiz 4/5
+  - [ ] Create a search index with a vector field and metadata fields
+  - [ ] Load 5 sample policy chunks into it
+  - [ ] Run a pure vector query and a keyword query; compare
+- **6:30 PM–7:30 PM** · .NET · **Clean architecture & DDD** _(Clean Architecture, DDD, CQRS, Microservices)_ — quiz 4/5
+  - [ ] Dependency rule, layers
+  - [ ] Aggregates, value objects, bounded contexts (Policy vs Claims)
+  - [ ] Modular monolith vs microservices
+
+### Day 14 — Tue, 12 Jan — Your study day (9 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "What did you learn from a failed project?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Trees** _(Binary Trees (DFS/BFS))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Binary Tree Level Order Traversal (LC 102)
+  - [ ] Solve: Binary Tree Right Side View (LC 199)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Trees** _(Binary Trees (DFS/BFS))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Count Good Nodes in Binary Tree (LC 1448)
+  - [ ] Solve: Validate Binary Search Tree (LC 98)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Trees** _(Binary Trees (DFS/BFS))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Kth Smallest Element in a BST (LC 230)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · EQ & Resilience · **Confidence: evidence log** _(Emotional Intelligence, Focus & Resilience)_ — quiz 4/5
+  - [ ] Write 10 things you have already done well in your career
+  - [ ] Add 1 new win from this week
+- **11:30 AM–12:30 PM** · Principles & Patterns · **Head First DP · Ch 5: The Singleton pattern** _(Creational patterns: Singleton, Factory Method, Abstract Factory, Builder)_ — quiz 4/5
+  - [ ] Read chapter 5 (Chocolate factory)
+  - [ ] C# exercise: Lazy<T> singleton vs AddSingleton in DI; why double-checked locking is easy to get wrong
+  - [ ] When NOT to use Singleton (testing, hidden global state)
+- **12:30 PM–1:30 PM** · System Design · **ByteByteGo session #1** — write ≥150 chars
+  - [ ] Read or watch with the book closed afterwards
+  - [ ] Redraw one diagram from memory
+  - ✍️ Pick one ByteByteGo lesson that matches this week’s weakest design topic. Write 3 takeaways and one trade-off you could defend in an interview.
+- **2:30 PM–3:30 PM** · System Design · **Alex Xu Vol 1 · Ch 8: Design a URL shortener** _(Case: URL Shortener)_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Base62 vs hash + collision, 301 vs 302
+  - [ ] Data model, cache, analytics path
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **3:30 PM–4:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **4:30 PM–5:30 PM** · AI / Agents / MCP · **RAG fundamentals** _(RAG & Vector Search)_ — quiz 4/5
+  - [ ] Chunking, embeddings, vector + hybrid search, re-ranking
+  - [ ] Azure AI Search vs Cosmos DB vector search
+  - [ ] Security trimming
+- **6:30 PM–7:30 PM** · Open block · **Your topic** — choose your topic, then quiz or summary
+  - [ ] Choose the topic you prepared
+  - [ ] Study with the book closed for the last 15 minutes: explain it aloud
+  - [ ] Take the quiz, or write a summary if the topic has no question bank
+
+### Day 15 — Wed, 13 Jan — Your study day (9.5 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How would you design a claims platform for 10x growth?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–8:30 AM** · DSA (C#) · **DSA: Trees** _(Binary Trees (DFS/BFS))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Construct Binary Tree from Preorder and Inorder (LC 105)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **8:30 AM–9:30 AM** · DSA (C#) · **DSA: Trees** _(Binary Trees (DFS/BFS))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Binary Tree Maximum Path Sum (LC 124)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:30 AM–10:30 AM** · DSA (C#) · **DSA: Trees** _(Binary Trees (DFS/BFS))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Serialize and Deserialize Binary Tree (LC 297)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **11:30 AM–12:30 PM** · System Design · **Queues & event-driven design** _(Messaging, Queues & Event-Driven)_ — quiz 4/5
+  - [ ] Queues vs pub/sub, at-least-once + idempotency
+  - [ ] Kafka partitions & consumer groups, DLQ, backpressure
+  - [ ] Event sourcing in one paragraph
+- **12:30 PM–1:30 PM** · Principles & Patterns · **Head First DP · Ch 6: The Command pattern** _(Behavioral patterns: Strategy, Observer, Command, State)_ — quiz 4/5
+  - [ ] Read chapter 6 (Remote control)
+  - [ ] C# exercise: ICommand with Execute/Undo for policy endorsements
+  - [ ] Map to MediatR requests and job queues
+- **2:30 PM–3:30 PM** · Microservices · **Microservices: containers, health checks, YARP gateway** _(Microservices with .NET: containers, gateway & operations)_ — quiz 4/5
+  - [ ] Multi-stage Dockerfile for one service
+  - [ ] Liveness vs readiness endpoints
+  - [ ] YARP gateway in front of two services
+- **3:30 PM–4:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **4:30 PM–5:30 PM** · Azure · **AZ-900: security, governance, cost** _(AZ-900: Security, Governance & Cost)_ — quiz 4/5
+  - [ ] RBAC vs Azure Policy, locks, tags
+  - [ ] Zero Trust, defense in depth, Defender for Cloud
+  - [ ] Pricing vs TCO calculator, Cost Management
+- **6:30 PM–7:30 PM** · Azure · **Cosmos DB hands-on: change feed and RU cost** _(Azure Cosmos DB)_ — quiz 4/5
+  - [ ] Point read vs query: compare the RU charge
+  - [ ] Change feed processor updating a read model
+  - [ ] Fix one hot-partition design
+- **7:30 PM–8:30 PM** · AI / Agents / MCP · **Project 1: ingestion pipeline** _(RAG & Vector Search)_ — quiz 4/5
+  - [ ] Chunk 3–5 sample policy documents (PDF/markdown)
+  - [ ] Generate embeddings and store in a vector index
+  - [ ] Test retrieval for 5 questions
+
+### Day 16 — Thu, 14 Jan — Your study day (9.5 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Explain what an MCP server is and why it is useful." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **Timed set: everything up to trees** _(mixed DSA (C#))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pick 2 unseen mediums from the patterns so far (LeetCode problem list, random order)
+  - [ ] 25 minutes each, talk aloud as in an interview, no hints
+  - [ ] Write: pattern spotted, mistakes, time taken
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Tries** _(Tries & Strings)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: TrieNode[26] children + end flag; DFS for wildcards; trie + backtracking.
+  - [ ] Solve: Implement Trie (LC 208)
+  - [ ] Solve: Design Add and Search Words (LC 211)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Heap / priority queue** _(Heaps / Priority Queue)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: PriorityQueue<TElement,TPriority> (a min-heap), top-K with a size-K heap, two heaps for the median.
+  - [ ] Solve: Kth Largest Element in a Stream (LC 703)
+  - [ ] Solve: Last Stone Weight (LC 1046)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · English · **Spoken English book: practice #4** — write ≥150 chars
+  - [ ] Record yourself
+  - [ ] Repeat the 3 hardest sentences five times
+  - ✍️ Do one exercise from your Practice Oriented Spoken English book aloud. Write 5 new sentences from it that you could use in an interview.
+- **11:30 AM–12:30 PM** · System Design · **Alex Xu Vol 1 · Ch 9: Design a web crawler** _(Design a web crawler (Xu V1 Ch 9))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] URL frontier (politeness + priority), HTML downloader, DNS cache
+  - [ ] Dedup (content hash), robots.txt, spider traps
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **12:30 PM–1:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **2:30 PM–4:00 PM** · LLD · **LLD #3: Splitwise** _(LLD Case: Splitwise / Expense Sharing)_ — quiz 4/5
+  - [ ] Entities, split strategies, balance sheet
+  - [ ] Simplify debts
+  - [ ] Money as decimal / minor units
+- **4:00 PM–5:00 PM** · AI / Agents / MCP · **Agent patterns** _(AI Agents: Patterns & Multi-Agent)_ — quiz 4/5
+  - [ ] Agent loop, ReAct, tool use, memory
+  - [ ] Single vs multi-agent; workflows vs agents
+  - [ ] Prompt injection and human-in-the-loop
+- **6:30 PM–7:30 PM** · Planning · **Job search #2: ask 5 people for referrals** — write ≥150 chars
+  - [ ] Search Staff/Principal roles at global companies (India, remote, relocation)
+  - [ ] Prefer referrals over cold applications
+  - [ ] Update your application list
+  - ✍️ Write what you did in this block: companies, roles, people contacted, next follow-up date.
+- **7:30 PM–8:30 PM** · .NET · **Modern C# & performance** _(Modern C# & Performance)_ — quiz 4/5
+  - [ ] Records, pattern matching, primary constructors
+  - [ ] Span/ArrayPool, System.Text.Json source gen
+  - [ ] Write one BenchmarkDotNet benchmark
+
+### Day 17 — Fri, 15 Jan — Your study day (9.5 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How do you keep your technical skills current?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Tries** _(Tries & Strings)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Word Search II (LC 212)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Heap / priority queue** _(Heaps / Priority Queue)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: K Closest Points to Origin (LC 973)
+  - [ ] Solve: Kth Largest Element in an Array (LC 215)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Heap / priority queue** _(Heaps / Priority Queue)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Task Scheduler (LC 621)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **11:30 AM–12:30 PM** · System Design · **Alex Xu Vol 1 · Ch 10: Design a notification system** _(Case: Notification System)_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Channels (push/SMS/email), device tokens, templates, preferences
+  - [ ] Queues per channel, retries, DLQ, rate limits, dedup, tracking
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **12:30 PM–1:30 PM** · Principles & Patterns · **Head First DP · Ch 7: Adapter and Facade** _(Structural patterns: Adapter, Decorator, Facade, Proxy)_ — quiz 4/5
+  - [ ] Read chapter 7 (Home theater)
+  - [ ] C# exercise: adapt a legacy payment client to IPaymentGateway; ClaimSubmissionFacade over 5 services
+  - [ ] Principle of Least Knowledge — tie back to Law of Demeter
+- **2:30 PM–3:30 PM** · System Design · **Timed system design mock #2** _(mixed System Design)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] 45 minutes, aloud, blank page: notification system or news feed
+  - [ ] 15 minutes: compare with your notes; write the 2 weakest moments
+- **3:30 PM–4:30 PM** · System Design · **Alex Xu Vol 1 · Ch 11: Design a news feed system** _(Case: News Feed / Timeline)_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Feed publishing vs feed building; fan-out on write vs read, hybrid for celebrities
+  - [ ] Cache layers, cursor pagination
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **4:30 PM–5:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **Project 1: grounded chat with function calling** _(Semantic Kernel (.NET))_ — quiz 4/5
+  - [ ] Add a retrieval plugin to the kernel
+  - [ ] Answer with citations to the source chunk
+  - [ ] Add a function filter that logs every tool call
+- **7:30 PM–8:30 PM** · Behavioral · **Your "why did you leave" answer** _(Leadership, Conflict & the "Why did you leave?" Answer)_ — quiz 4/5
+  - [ ] Write a calm, honest 30-second answer (no blame)
+  - [ ] Practise it aloud 5 times
+  - [ ] Prepare conflict and mentoring examples
+
+### Day 18 — Sat, 16 Jan — Your study day (9.5 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Describe a time you influenced a team without authority." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–8:30 AM** · DSA (C#) · **DSA: Heap / priority queue** _(Heaps / Priority Queue)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Design Twitter (LC 355)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **8:30 AM–9:30 AM** · DSA (C#) · **DSA: Heap / priority queue** _(Heaps / Priority Queue)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Find Median from Data Stream (LC 295)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:30 AM–10:30 AM** · DSA (C#) · **DSA: Backtracking** _(Backtracking)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: choose → explore → un-choose; skip duplicates after sorting; prune early.
+  - [ ] Solve: Subsets (LC 78)
+  - [ ] Solve: Combination Sum (LC 39)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · DSA (C#) · **DSA: Backtracking** _(Backtracking)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Permutations (LC 46)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **11:30 AM–1:00 PM** · LLD · **Case study #1 (your experience): claims lifecycle** _(LLD case studies: insurance (claims, rating, documents))_ — quiz 4/5
+  - [ ] Pick the matching project from your STAR scenarios: the claims / policy workflow you built (states, approvals, audit)
+  - [ ] Ask Claude: "Act as an LLD interviewer. Here is a system I built: <your summary>. Ask me 5 clarifying questions, then let me design the classes, then critique my design." Answer every question yourself first
+  - [ ] Write requirements → entities → class diagram → key interfaces → core code (C#)
+  - [ ] Note which patterns you used and one thing you would design differently today
+- **1:00 PM–1:30 PM** · English · **English: answer endings** _(English & Interview Communication)_ — quiz 4/5
+  - [ ] Practise closing each answer with a one-line result
+  - [ ] Record 3 answers; count fillers
+- **2:30 PM–4:00 PM** · System Design · **Alex Xu Vol 1 · Ch 12: Design a chat system** _(Case: Chat System)_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] WebSocket vs long polling, stateful chat servers, service discovery
+  - [ ] Message IDs/ordering, KV storage, online presence, group fan-out
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **4:00 PM–5:00 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **6:30 PM–7:30 PM** · Azure · **Azure architecture building blocks** _(Azure Architecture: Messaging, Compute, APIM)_ — quiz 4/5
+  - [ ] Service Bus vs Event Grid vs Event Hubs
+  - [ ] Functions/Durable Functions, Container Apps vs AKS, APIM
+  - [ ] Key Vault + Managed Identity, Front Door, Private Endpoints
+- **7:30 PM–8:30 PM** · Open block · **Your topic** — choose your topic, then quiz or summary
+  - [ ] Choose the topic you prepared
+  - [ ] Study with the book closed for the last 15 minutes: explain it aloud
+  - [ ] Take the quiz, or write a summary if the topic has no question bank
+
+### Day 19 — Sun, 17 Jan — Sunday: week 3 surprise test & reset (4 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "What are your strengths and one real weakness?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–8:30 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **8:30 AM–9:30 AM** · Tests · **Week 3 surprise test** — surprise test
+  - [ ] 20 questions from everything you studied this week
+  - [ ] No notes, no phone, one sitting
+  - [ ] Questions are hidden until you start
+- **9:30 AM–10:00 AM** · Tests · **Feedback review: study every wrong answer** — write ≥150 chars
+  - [ ] Open the test feedback page
+  - [ ] Re-read the explanation and your notes for each miss
+  - [ ] Write the corrected idea in your own words
+  - ✍️ For each wrong answer in the surprise test: why you chose it, why the right answer is right, and the rule you will remember.
+- **10:00 AM–11:00 AM** · Spaced Review · **Weak-topic re-study** — quiz 4/5
+  - [ ] The app picks your weakest module of the week
+  - [ ] Re-study it from your notes and the linked resources
+  - [ ] Pass its quiz
+- **11:30 AM–12:00 PM** · EQ & Resilience · **Weekly retrospective** — write ≥150 chars
+  - [ ] Look at your streak, XP and habit points
+  - [ ] Be honest, not harsh
+  - ✍️ What went well this week? What did not? Focus rating (1-10), consistency, heated or impulsive moments and what triggered them, one change for next week.
+- **12:00 PM–12:30 PM** · EQ & Resilience · **Weekly trigger review** — write ≥150 chars
+  - [ ] Open the Journal tab and read 7 days of trigger notes
+  - [ ] Count the days you paused before reacting
+  - [ ] Pick one trigger and one concrete response for next week
+  - ✍️ Read this week’s trigger log and "paused before reacting" checks. Which trigger came up most? What did you do, what will you do next time, and what is your one trigger to work on this week?
+
+---
+
+## Week 4
+
+### Day 20 — Mon, 18 Jan — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Walk me through your AI project in two minutes." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Backtracking** _(Backtracking)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Subsets II (LC 90)
+  - [ ] Solve: Combination Sum II (LC 40)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Backtracking** _(Backtracking)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Word Search (LC 79)
+  - [ ] Solve: Palindrome Partitioning (LC 131)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–11:00 AM** · Principles & Patterns · **Head First DP · Ch 8: The Template Method pattern** _(Head First: Template Method, Iterator & Composite (Ch 8–9))_ — quiz 4/5
+  - [ ] Read chapter 8 (Coffee and tea)
+  - [ ] C# exercise: abstract ClaimImporter with ImportAsync() template + hooks for CSV/XML/API
+  - [ ] Hollywood Principle; Template Method vs Strategy
+- **11:30 AM–12:00 PM** · DSA (C#) · **DSA: Backtracking** _(Backtracking)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Letter Combinations of a Phone Number (LC 17)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **12:00 PM–1:30 PM** · Microservices · **Microservices: claims payout saga** _(Microservices with .NET: messaging, sagas & resilience)_ — quiz 4/5
+  - [ ] Steps: reserve → approve → pay → notify, each with a compensating action
+  - [ ] Orchestrated version in C#
+  - [ ] Compare with choreography: visibility and coupling
+- **2:30 PM–3:30 PM** · System Design · **Scaler system design session #3** — write ≥150 chars
+  - [ ] Watch at 1.25× with notes
+  - [ ] Write takeaways in your own words
+  - [ ] Add one diagram to your learning notes
+  - ✍️ Watch one Scaler system design recording (chat, feed or notification). Write 3 takeaways, 1 thing that differs from Alex Xu, and 1 question you still have.
+- **3:30 PM–4:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **4:30 PM–5:30 PM** · Behavioral · **Case study write-up #3** — write ≥150 chars
+  - [ ] Draw the architecture before and after
+  - [ ] Write 3 hard follow-up questions and your answers
+  - [ ] Tell it aloud in 5 minutes
+  - ✍️ Turn high-impact scenario #3 into a one-page case study: context, constraints, your options, the decision and why, design patterns used, challenges as lead/architect, result with numbers. Keep client and company names out.
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **Project 1: finish, README, push** _(RAG & Vector Search)_ — quiz 4/5
+  - [ ] Add 5 evaluation questions with expected answers
+  - [ ] README with architecture diagram and how to run
+  - [ ] Push to GitHub
+- **7:30 PM–8:30 PM** · AI / Agents / MCP · **MCP concepts** _(Model Context Protocol (MCP) Concepts)_ — quiz 4/5
+  - [ ] Read modelcontextprotocol.io: architecture, host/client/server
+  - [ ] Tools vs resources vs prompts; stdio vs Streamable HTTP
+  - [ ] Lifecycle: initialize → initialized → calls
+
+### Day 21 — Tue, 19 Jan — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How do you decide between Container Apps and AKS?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Backtracking** _(Backtracking)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: N-Queens (LC 51)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **Timed set: everything up to backtracking** _(mixed DSA (C#))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pick 2 unseen mediums from the patterns so far (LeetCode problem list, random order)
+  - [ ] 25 minutes each, talk aloud as in an interview, no hints
+  - [ ] Write: pattern spotted, mistakes, time taken
+- **10:00 AM–11:00 AM** · System Design · **Alex Xu Vol 1 · Ch 13: Design a search autocomplete system** _(Design search autocomplete (Xu V1 Ch 13))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Trie with cached top-k at each node, data gathering service, sampling
+  - [ ] Sharding the trie, filter layer
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **11:30 AM–12:00 PM** · DSA (C#) · **DSA: Graphs** _(Graphs: BFS, DFS, Topological Sort)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: grid DFS/BFS, multi-source BFS, topological sort (Kahn), union-find.
+  - [ ] Solve: Number of Islands (LC 200)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **12:00 PM–1:30 PM** · Microservices · **Microservices: Aspire and OpenTelemetry** _(Microservices with .NET: containers, gateway & operations)_ — quiz 4/5
+  - [ ] Run your services from an Aspire AppHost
+  - [ ] Follow one request across services in the dashboard
+  - [ ] Add one custom metric
+- **2:30 PM–3:30 PM** · LLD · **Concurrency in C#** _(Concurrency in C#)_ — quiz 4/5
+  - [ ] Races, deadlocks, Interlocked; producer-consumer with Channel<T>
+  - [ ] ConcurrentDictionary, SemaphoreSlim, lock vs async code
+  - [ ] Deadlock example + fix by lock ordering
+- **3:30 PM–4:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **4:30 PM–5:30 PM** · Azure · **Cosmos DB deep dive: claims data model** _(Azure Cosmos DB)_ — quiz 4/5
+  - [ ] Design containers for policies, claims, documents
+  - [ ] Pick partition keys and estimate RUs
+  - [ ] Change feed → read models
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **Project 2 kickoff: MCP server in C#** _(Building MCP Servers in C#)_ — quiz 4/5
+  - [ ] dotnet new console; add ModelContextProtocol + Microsoft.Extensions.Hosting
+  - [ ] AddMcpServer().WithStdioServerTransport().WithToolsFromAssembly()
+  - [ ] One [McpServerTool] "GetPolicy(policyNumber)" with fake data
+- **7:30 PM–8:30 PM** · .NET · **.NET runtime: interview-depth revision** _(.NET Runtime: CLR, GC, Memory)_ — quiz 4/5
+  - [ ] Explain GC to a junior in 2 minutes (aloud)
+  - [ ] Diagnose a memory leak: dotnet-counters, dotnet-dump
+  - [ ] Native AOT trade-offs
+
+### Day 22 — Wed, 20 Jan — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Tell me about a time you delivered bad news to stakeholders." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Graphs** _(Graphs: BFS, DFS, Topological Sort)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Clone Graph (LC 133)
+  - [ ] Solve: Max Area of Island (LC 695)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Graphs** _(Graphs: BFS, DFS, Topological Sort)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Pacific Atlantic Water Flow (LC 417)
+  - [ ] Solve: Surrounded Regions (LC 130)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Graphs** _(Graphs: BFS, DFS, Topological Sort)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Rotting Oranges (LC 994)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · EQ & Resilience · **Consistency check-in** _(Emotional Intelligence, Focus & Resilience)_ — quiz 4/5
+  - [ ] Review your streak and habit points
+  - [ ] Apply "never miss twice" to one weak habit
+- **11:30 AM–12:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **12:30 PM–1:30 PM** · AI / Agents / MCP · **Project 2: claims tools** _(Building MCP Servers in C#)_ — quiz 4/5
+  - [ ] Add tools: SearchClaims, GetClaimStatus, ListRequiredDocuments
+  - [ ] Test with MCP Inspector
+  - [ ] Logs go to stderr only
+- **2:30 PM–4:00 PM** · Principles & Patterns · **Head First DP · Ch 9: The Iterator and Composite patterns** _(Head First: Template Method, Iterator & Composite (Ch 8–9))_ — quiz 4/5
+  - [ ] Read chapter 9 (Diner menus)
+  - [ ] C# exercise: IEnumerable/yield as Iterator; Composite for policy → coverages → riders pricing tree
+  - [ ] Transparency vs safety in Composite
+- **4:00 PM–5:30 PM** · System Design · **Alex Xu Vol 1 · Ch 14: Design YouTube** _(Design YouTube & Google Drive (Xu V1 Ch 14–15))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Upload flow with pre-signed URLs, transcoding DAG, CDN cost optimisation
+  - [ ] Streaming protocols, error handling
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **6:30 PM–7:30 PM** · .NET · **EF Core: find and fix slow queries** _(EF Core & Data Access Performance)_ — quiz 4/5
+  - [ ] Log the SQL, find an N+1 and fix it
+  - [ ] Compiled queries, split queries, indexes
+  - [ ] Optimistic concurrency conflict demo
+- **7:30 PM–8:30 PM** · Open block · **Your topic** — choose your topic, then quiz or summary
+  - [ ] Choose the topic you prepared
+  - [ ] Study with the book closed for the last 15 minutes: explain it aloud
+  - [ ] Take the quiz, or write a summary if the topic has no question bank
+
+### Day 23 — Thu, 21 Jan — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How do you make sure code quality stays high in a team?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Graphs** _(Graphs: BFS, DFS, Topological Sort)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Walls and Gates (LC 286)
+  - [ ] Solve: Course Schedule (LC 207)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Graphs** _(Graphs: BFS, DFS, Topological Sort)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Course Schedule II (LC 210)
+  - [ ] Solve: Redundant Connection (LC 684)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–11:00 AM** · DSA (C#) · **DSA: Graphs** _(Graphs: BFS, DFS, Topological Sort)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Number of Connected Components (LC 323)
+  - [ ] Solve: Graph Valid Tree (LC 261)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **11:30 AM–12:30 PM** · System Design · **Alex Xu Vol 1 · Ch 15: Design Google Drive** _(Design YouTube & Google Drive (Xu V1 Ch 14–15))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Block servers, delta sync, compression, metadata DB, notification service (long polling)
+  - [ ] Conflict resolution and storage savings
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **12:30 PM–1:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **2:30 PM–4:00 PM** · LLD · **LLD #4: Elevator system** _(LLD: Elevator, vending machine & ATM)_ — quiz 4/5
+  - [ ] Requirements: N elevators, requests, directions
+  - [ ] State pattern for the car, scheduling strategy (SCAN/LOOK)
+  - [ ] Core classes + concurrency in C#
+- **4:00 PM–5:00 PM** · Courses & Projects · **Zeux Innovation Master Class — session** — write ≥150 chars
+  - ✍️ Watch one Zeux master class session. Write 3 key takeaways and how one idea could become a feature in your AI projects.
+- **5:00 PM–5:30 PM** · English · **English: mock self-intro v2** _(English & Interview Communication)_ — quiz 4/5
+  - [ ] Re-record your 2-minute intro
+  - [ ] Compare with your first recording
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **Project 2: resources, prompts, real host** _(Model Context Protocol (MCP) Concepts)_ — quiz 4/5
+  - [ ] Add a resource (policy document) and a prompt ("summarise claim")
+  - [ ] Connect the server to VS Code or Claude Desktop
+  - [ ] Run 3 real conversations that use your tools
+- **7:30 PM–8:30 PM** · Azure · **Azure Well-Architected Framework** _(Azure Well-Architected Framework)_ — quiz 4/5
+  - [ ] Five pillars with one design decision each
+  - [ ] RTO/RPO, active-active vs active-passive
+  - [ ] IaC with Bicep — read one sample
+
+### Day 24 — Fri, 22 Jan — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Explain eventual consistency with a real example." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Graphs** _(Graphs: BFS, DFS, Topological Sort)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Word Ladder (LC 127)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **Timed set: everything up to graphs** _(mixed DSA (C#))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pick 2 unseen mediums from the patterns so far (LeetCode problem list, random order)
+  - [ ] 25 minutes each, talk aloud as in an interview, no hints
+  - [ ] Write: pattern spotted, mistakes, time taken
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: 1-D dynamic programming** _(Dynamic Programming 1-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: define state, recurrence, base case; top-down memo → bottom-up → O(1) space.
+  - [ ] Solve: Climbing Stairs (LC 70)
+  - [ ] Solve: Min Cost Climbing Stairs (LC 746)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · English · **Spoken English book: practice #5** — write ≥150 chars
+  - [ ] Record yourself
+  - [ ] Repeat the 3 hardest sentences five times
+  - ✍️ Do one exercise from your Practice Oriented Spoken English book aloud. Write 5 new sentences from it that you could use in an interview.
+- **11:30 AM–12:30 PM** · LLD · **Timed LLD mock: unseen problem** _(mixed LLD)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pick one: food delivery, meeting scheduler or file system
+  - [ ] 45 minutes: requirements → classes → C# code
+- **12:30 PM–1:30 PM** · Principles & Patterns · **Head First DP · Ch 10: The State pattern** _(Behavioral patterns: Strategy, Observer, Command, State)_ — quiz 4/5
+  - [ ] Read chapter 10 (Gumball machine)
+  - [ ] C# exercise: claim lifecycle as State classes (Submitted → Assessed → Approved/Rejected → Paid)
+  - [ ] State vs Strategy — who switches?
+- **2:30 PM–3:30 PM** · System Design · **Alex Xu Vol 1 · Ch 16: The learning continues + Staff-level thinking** _(Staff-Level Design: Trade-offs & Leadership)_ — quiz 4/5
+  - [ ] Skim chapter 16 reading list; pick 3 real-world architecture articles to read later
+  - [ ] Drive requirements & non-goals; trade-off statements; evolution at 10×
+  - [ ] Build vs buy, strangler fig migrations
+- **3:30 PM–4:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **4:30 PM–5:30 PM** · Behavioral · **Leadership stories** _(Leadership, Conflict & the "Why did you leave?" Answer)_ — quiz 4/5
+  - [ ] Prepare: conflict, mentoring, influence without authority, ambiguity
+  - [ ] One story each, 2 minutes, aloud
+- **6:30 PM–7:30 PM** · Planning · **Job search #3: first applications** — write ≥150 chars
+  - [ ] Search Staff/Principal roles at global companies (India, remote, relocation)
+  - [ ] Prefer referrals over cold applications
+  - [ ] Update your application list
+  - ✍️ Write what you did in this block: companies, roles, people contacted, next follow-up date.
+- **7:30 PM–8:30 PM** · AI / Agents / MCP · **Multi-agent orchestration** _(AI Agents: Patterns & Multi-Agent)_ — quiz 4/5
+  - [ ] Sequential, concurrent, handoff, group chat patterns
+  - [ ] SK ChatCompletionAgent; read about Microsoft Agent Framework
+  - [ ] Design doc: claims triage with 3 agents
+
+### Day 25 — Sat, 23 Jan — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Why should we hire you?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: 1-D dynamic programming** _(Dynamic Programming 1-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: House Robber (LC 198)
+  - [ ] Solve: House Robber II (LC 213)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: 1-D dynamic programming** _(Dynamic Programming 1-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Longest Palindromic Substring (LC 5)
+  - [ ] Solve: Palindromic Substrings (LC 647)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–11:00 AM** · System Design · **Reliability & observability** _(Reliability & Observability)_ — quiz 4/5
+  - [ ] SLI/SLO/SLA, error budgets, golden signals
+  - [ ] Circuit breaker, retries with jitter, bulkheads
+  - [ ] OpenTelemetry tracing
+- **11:30 AM–12:00 PM** · DSA (C#) · **DSA: 1-D dynamic programming** _(Dynamic Programming 1-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Decode Ways (LC 91)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **12:00 PM–1:30 PM** · System Design · **Microservices & cloud design patterns** _(Microservices & cloud design patterns)_ — quiz 4/5
+  - [ ] Decomposition by business capability / bounded context; database per service
+  - [ ] API gateway, BFF, service discovery, sidecar / service mesh
+  - [ ] Saga, outbox, CQRS, strangler fig, circuit breaker, bulkhead — when each fits (Azure Architecture Center patterns)
+- **2:30 PM–3:30 PM** · System Design · **Timed system design mock #3** _(mixed System Design)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] 45 minutes, aloud, blank page: chat system or YouTube
+  - [ ] 15 minutes: compare with your notes; write the 2 weakest moments
+- **3:30 PM–4:30 PM** · Principles & Patterns · **Head First DP · Ch 11: The Proxy pattern** _(Structural patterns: Adapter, Decorator, Facade, Proxy)_ — quiz 4/5
+  - [ ] Read chapter 11 (remote/virtual/protection proxies)
+  - [ ] C# exercise: lazy-loading document proxy + authorization proxy; DispatchProxy
+  - [ ] Proxy vs Decorator
+- **4:30 PM–5:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **6:30 PM–7:30 PM** · .NET · **CQRS, events, microservices in .NET** _(Clean Architecture, DDD, CQRS, Microservices)_ — quiz 4/5
+  - [ ] CQRS read models, domain vs integration events
+  - [ ] Outbox in .NET
+  - [ ] When not to use microservices
+- **7:30 PM–8:30 PM** · AI / Agents / MCP · **Project 3 kickoff: claims triage agents** _(AI Agents: Patterns & Multi-Agent)_ — quiz 4/5
+  - [ ] Create repo "claims-triage-agents"
+  - [ ] Agent 1: intake (extract fields), Agent 2: policy checker, Agent 3: reviewer
+  - [ ] Run them sequentially on 3 sample claims
+
+### Day 26 — Sun, 24 Jan — Sunday: week 4 surprise test & reset (4 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Describe how you handle conflict in a team." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–8:30 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **8:30 AM–9:30 AM** · Tests · **Week 4 surprise test** — surprise test
+  - [ ] 20 questions from everything you studied this week
+  - [ ] No notes, no phone, one sitting
+  - [ ] Questions are hidden until you start
+- **9:30 AM–10:00 AM** · Tests · **Feedback review: study every wrong answer** — write ≥150 chars
+  - [ ] Open the test feedback page
+  - [ ] Re-read the explanation and your notes for each miss
+  - [ ] Write the corrected idea in your own words
+  - ✍️ For each wrong answer in the surprise test: why you chose it, why the right answer is right, and the rule you will remember.
+- **10:00 AM–11:00 AM** · Spaced Review · **Weak-topic re-study** — quiz 4/5
+  - [ ] The app picks your weakest module of the week
+  - [ ] Re-study it from your notes and the linked resources
+  - [ ] Pass its quiz
+- **11:30 AM–12:00 PM** · EQ & Resilience · **Weekly retrospective** — write ≥150 chars
+  - [ ] Look at your streak, XP and habit points
+  - [ ] Be honest, not harsh
+  - ✍️ What went well this week? What did not? Focus rating (1-10), consistency, heated or impulsive moments and what triggered them, one change for next week.
+- **12:00 PM–12:30 PM** · EQ & Resilience · **Weekly trigger review** — write ≥150 chars
+  - [ ] Open the Journal tab and read 7 days of trigger notes
+  - [ ] Count the days you paused before reacting
+  - [ ] Pick one trigger and one concrete response for next week
+  - ✍️ Read this week’s trigger log and "paused before reacting" checks. Which trigger came up most? What did you do, what will you do next time, and what is your one trigger to work on this week?
+
+---
+
+## Week 5
+
+### Day 27 — Mon, 25 Jan — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "What would you do in your first 90 days here?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: 1-D dynamic programming** _(Dynamic Programming 1-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Coin Change (LC 322)
+  - [ ] Solve: Maximum Product Subarray (LC 152)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: 1-D dynamic programming** _(Dynamic Programming 1-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Word Break (LC 139)
+  - [ ] Solve: Longest Increasing Subsequence (LC 300)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: 1-D dynamic programming** _(Dynamic Programming 1-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Partition Equal Subset Sum (LC 416)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · Courses & Projects · **Portfolio polish** — write ≥150 chars
+  - ✍️ Update the READMEs of your AI projects: problem, architecture, what you learned, demo link. List what is still missing.
+- **11:30 AM–12:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **12:30 PM–1:30 PM** · Behavioral · **Case study write-up #4** — write ≥150 chars
+  - [ ] Draw the architecture before and after
+  - [ ] Write 3 hard follow-up questions and your answers
+  - [ ] Tell it aloud in 5 minutes
+  - ✍️ Turn high-impact scenario #4 into a one-page case study: context, constraints, your options, the decision and why, design patterns used, challenges as lead/architect, result with numbers. Keep client and company names out.
+- **2:30 PM–4:00 PM** · LLD · **LLD #5: Movie ticket booking** _(LLD: Movie, library & hotel booking)_ — quiz 4/5
+  - [ ] Entities: theatre, show, seat, booking, payment
+  - [ ] Seat locking with expiry; concurrency on the same seat
+  - [ ] Core classes + the patterns you used
+- **4:00 PM–5:30 PM** · System Design · **Design: insurance claims & payments platform (your domain)** _(Case: Insurance Claims / Payments Platform)_ — quiz 4/5
+  - [ ] Claim state machine and audit
+  - [ ] Idempotent payouts, ledger, reconciliation
+  - [ ] Documents via SAS, async fraud scoring, multi-tenancy
+- **6:30 PM–7:30 PM** · Behavioral · **Mock behavioural: record yourself** — write ≥150 chars
+  - ✍️ Record answers to: tell me about yourself, why did you leave, biggest impact, a conflict. Watch them back and write 3 improvements.
+- **7:30 PM–8:30 PM** · Open block · **Your topic** — choose your topic, then quiz or summary
+  - [ ] Choose the topic you prepared
+  - [ ] Study with the book closed for the last 15 minutes: explain it aloud
+  - [ ] Take the quiz, or write a summary if the topic has no question bank
+
+### Day 28 — Tue, 26 Jan — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How do you prioritise when everything is urgent?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **Timed set: everything up to 1-D DP** _(mixed DSA (C#))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pick 2 unseen mediums from the patterns so far (LeetCode problem list, random order)
+  - [ ] 25 minutes each, talk aloud as in an interview, no hints
+  - [ ] Write: pattern spotted, mistakes, time taken
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Intervals & greedy** _(Greedy & Intervals)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: sort by start/end, merge or count overlaps, min-heap of end times; greedy choice + proof sketch.
+  - [ ] Solve: Insert Interval (LC 57)
+  - [ ] Solve: Merge Intervals (LC 56)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Intervals & greedy** _(Greedy & Intervals)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Non-overlapping Intervals (LC 435)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · Behavioral · **STAR polish** _(Behavioral: STAR Stories)_ — quiz 4/5
+  - [ ] Turn your 4 scenarios into 6–8 stories mapped to themes
+  - [ ] Trim each to 2 minutes
+- **11:30 AM–12:30 PM** · Principles & Patterns · **Head First DP · Ch 12: Compound patterns (MVC)** _(Head First: Compound patterns (MVC) & patterns in the real world (Ch 12–13))_ — quiz 4/5
+  - [ ] Read chapter 12 (Duck simulator + MVC)
+  - [ ] Spot Observer + Strategy + Composite inside MVC / ASP.NET Core MVC
+  - [ ] Draw how a request flows through ASP.NET Core MVC
+- **12:30 PM–1:30 PM** · System Design · **ByteByteGo session #2** — write ≥150 chars
+  - [ ] Read or watch with the book closed afterwards
+  - [ ] Redraw one diagram from memory
+  - ✍️ Pick one ByteByteGo lesson that matches this week’s weakest design topic. Write 3 takeaways and one trade-off you could defend in an interview.
+- **2:30 PM–3:30 PM** · System Design · **Scaler system design session #4** — write ≥150 chars
+  - [ ] Watch at 1.25× with notes
+  - [ ] Write takeaways in your own words
+  - [ ] Add one diagram to your learning notes
+  - ✍️ Watch one Scaler system design recording (any case study you have not watched). Write 3 takeaways, 1 thing that differs from Alex Xu, and 1 question you still have.
+- **3:30 PM–4:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **4:30 PM–5:30 PM** · AI / Agents / MCP · **Project 3: agents call your MCP server** _(Building MCP Servers in C#)_ — quiz 4/5
+  - [ ] Connect SK agents to your C# MCP server tools
+  - [ ] Add an approval step before any "write" tool
+  - [ ] Log tokens and tool calls
+- **6:30 PM–7:30 PM** · Azure · **AZ-900 practice test** _(mixed Azure)_ — quiz 4/5
+  - [ ] Full practice assessment on MS Learn
+  - [ ] Review every wrong answer
+  - [ ] Note your score — you book the exam yourself when ready
+- **7:30 PM–8:30 PM** · AI / Agents / MCP · **Evals, guardrails, cost** _(AI Evals, Safety, Cost)_ — quiz 4/5
+  - [ ] Build an eval set (10 cases) for Project 1 or 3
+  - [ ] Guardrails and Responsible AI principles
+  - [ ] Estimate monthly cost for 10k conversations
+
+### Day 29 — Wed, 27 Jan — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Tell me about a time you had to learn something fast." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Intervals & greedy** _(Greedy & Intervals)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Meeting Rooms (LC 252)
+  - [ ] Solve: Meeting Rooms II (LC 253)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Intervals & greedy** _(Greedy & Intervals)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Minimum Interval to Include Each Query (LC 1851)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–11:00 AM** · DSA (C#) · **DSA: Intervals & greedy** _(Greedy & Intervals)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Maximum Subarray (LC 53)
+  - [ ] Solve: Jump Game (LC 55)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **11:30 AM–1:00 PM** · LLD · **Case study #2 (your experience): premium rating / rules engine** _(LLD case studies: insurance (claims, rating, documents))_ — quiz 4/5
+  - [ ] Pick the matching project from your STAR scenarios: premium calculation, underwriting rules or pricing logic you worked on
+  - [ ] Ask Claude: "Act as an LLD interviewer. Here is a system I built: <your summary>. Ask me 5 clarifying questions, then let me design the classes, then critique my design." Answer every question yourself first
+  - [ ] Write requirements → entities → class diagram → key interfaces → core code (C#)
+  - [ ] Note which patterns you used and one thing you would design differently today
+- **1:00 PM–1:30 PM** · AI / Agents / MCP · **Claude Agent SDK: first agent** _(Claude Agent SDK: agents & subagents)_ — quiz 4/5
+  - [ ] Read the Agent SDK overview (code.claude.com/docs/en/agent-sdk)
+  - [ ] Install the SDK and run query() with a simple prompt
+  - [ ] Note how it differs from Semantic Kernel
+- **2:30 PM–3:30 PM** · Principles & Patterns · **Head First DP · Ch 13: Patterns in the real world + leftover patterns** _(Head First: Compound patterns (MVC) & patterns in the real world (Ch 12–13))_ — quiz 4/5
+  - [ ] Read chapter 13 and the appendix (Bridge, Builder, Chain of Responsibility, Flyweight, Mediator, Memento, Prototype, Visitor)
+  - [ ] C# exercise: Builder for an InsurancePolicy with optional riders; Chain of Responsibility for claim validation
+  - [ ] Anti-patterns: when a pattern makes code worse
+- **3:30 PM–4:30 PM** · Microservices · **Microservices: deploy to Azure Container Apps** _(Microservices with .NET: containers, gateway & operations)_ — quiz 4/5
+  - [ ] Deploy two services with managed identity
+  - [ ] Canary release with traffic splitting
+  - [ ] When you would pick AKS instead
+- **4:30 PM–5:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **Project 3: finish & demo** _(AI Agents: Patterns & Multi-Agent)_ — quiz 4/5
+  - [ ] README + architecture diagram
+  - [ ] Record a 2-minute demo video
+  - [ ] Push to GitHub
+- **7:30 PM–8:30 PM** · .NET · **.NET: performance interview questions** _(Modern C# & Performance)_ — quiz 4/5
+  - [ ] Answer aloud: GC, async, LINQ costs, allocations
+  - [ ] One BenchmarkDotNet comparison (string concat vs StringBuilder)
+
+### Day 30 — Thu, 28 Jan — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Where do you see yourself in three years?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Intervals & greedy** _(Greedy & Intervals)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Jump Game II (LC 45)
+  - [ ] Solve: Gas Station (LC 134)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Intervals & greedy** _(Greedy & Intervals)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Hand of Straights (LC 846)
+  - [ ] Solve: Merge Triplets to Form Target Triplet (LC 1899)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–11:00 AM** · System Design · **Alex Xu Vol 2 · Ch 2: Nearby friends** _(Proximity, nearby friends & maps (Xu V2 Ch 1–3))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] WebSocket servers + Redis pub/sub channel per user, location cache with TTL
+  - [ ] Scaling pub/sub with consistent hashing
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **11:30 AM–12:00 PM** · DSA (C#) · **DSA: Intervals & greedy** _(Greedy & Intervals)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Partition Labels (LC 763)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **12:00 PM–1:30 PM** · System Design · **Alex Xu Vol 2 · Ch 1: Proximity service** _(Proximity, nearby friends & maps (Xu V2 Ch 1–3))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Geohash vs quadtree vs Google S2; fixed vs evenly distributed grids
+  - [ ] Read-heavy scaling: replicas, caching geohash → business IDs
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **2:30 PM–3:30 PM** · LLD · **LLD #6: Vending machine & ATM (State pattern)** _(LLD: Elevator, vending machine & ATM)_ — quiz 4/5
+  - [ ] States: idle, has-money, dispensing, out-of-stock
+  - [ ] ATM: card, PIN, cash dispenser chain (Chain of Responsibility for notes)
+  - [ ] Core classes in C#
+- **3:30 PM–4:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **4:30 PM–5:30 PM** · AI / Agents / MCP · **Your own agent with subagents** _(AI Agents: Patterns & Multi-Agent)_ — quiz 4/5
+  - [ ] Write down: goal, tools, stop condition, limits
+  - [ ] Split one agent into a planner and 2 specialists
+  - [ ] Note where the split helped and where it only added cost
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **Claude 101 course** _(Claude 101 & Prompting with Claude)_ — quiz 4/5
+  - [ ] Complete the Claude 101 course modules
+  - [ ] Practise prompt structure with XML tags
+  - [ ] Compare tool use in the Claude API vs Semantic Kernel
+- **7:30 PM–8:30 PM** · Open block · **Your topic** — choose your topic, then quiz or summary
+  - [ ] Choose the topic you prepared
+  - [ ] Study with the book closed for the last 15 minutes: explain it aloud
+  - [ ] Take the quiz, or write a summary if the topic has no question bank
+
+### Day 31 — Fri, 29 Jan — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Explain the CAP theorem with an example from your domain." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–8:30 AM** · DSA (C#) · **DSA: Intervals & greedy** _(Greedy & Intervals)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Valid Parenthesis String (LC 678)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **8:30 AM–9:30 AM** · DSA (C#) · **DSA: Advanced graphs** _(Graphs: Dijkstra, Union-Find, MST)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: Dijkstra with PriorityQueue, Prim/Kruskal MST, Bellman-Ford with K stops, Hierholzer.
+  - [ ] Solve: Network Delay Time (LC 743)
+  - [ ] Solve: Min Cost to Connect All Points (LC 1584)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:30 AM–10:00 AM** · DSA (C#) · **DSA: Advanced graphs** _(Graphs: Dijkstra, Union-Find, MST)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Cheapest Flights Within K Stops (LC 787)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: 2-D dynamic programming** _(Dynamic Programming 2-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: grid DP, two-string DP (LCS/edit distance), knapsack variants, interval DP.
+  - [ ] Solve: Unique Paths (LC 62)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · English · **English: explain Project 3 in 2 minutes** _(English & Interview Communication)_ — quiz 4/5
+  - [ ] Problem → architecture → your decisions → result
+  - [ ] Record once, cut fillers
+- **11:30 AM–1:00 PM** · System Design · **Alex Xu Vol 2 · Ch 3: Google Maps** _(Proximity, nearby friends & maps (Xu V2 Ch 1–3))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Map tiles, routing tiles, hierarchical routing, ETA service
+  - [ ] Location update ingestion via Kafka, navigation adaptation
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **1:00 PM–1:30 PM** · AI / Agents / MCP · **Claude Agent SDK: tools, permissions, hooks** _(Claude Agent SDK: agents & subagents)_ — quiz 4/5
+  - [ ] Allowed tools and permission modes
+  - [ ] Add a hook that logs every tool call
+  - [ ] Block one risky action with a hook
+- **2:30 PM–3:30 PM** · Microservices · **Microservices: monolith migration plan** _(Microservices with .NET: boundaries & communication)_ — quiz 4/5
+  - [ ] Strangler fig plan for your last product, first 3 steps
+  - [ ] Data split and dual-write risks
+  - [ ] Metrics that tell you to stop or continue
+- **3:30 PM–4:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **4:30 PM–5:30 PM** · Azure · **Design: Azure architecture for an insurance SaaS** _(Azure Architecture: Messaging, Compute, APIM)_ — quiz 4/5
+  - [ ] Draw it: Front Door, APIM, Container Apps, Service Bus, Cosmos DB, AI Search, Key Vault
+  - [ ] Explain identity, networking, DR
+- **6:30 PM–7:30 PM** · .NET · **async in production** _(async/await & Tasks)_ — quiz 4/5
+  - [ ] Find thread-pool starvation with dotnet-counters
+  - [ ] Channels and bounded concurrency
+  - [ ] Cancellation end to end
+- **7:30 PM–8:30 PM** · AI / Agents / MCP · **MCP over HTTP + deploy** _(Building MCP Servers in C#)_ — quiz 4/5
+  - [ ] ModelContextProtocol.AspNetCore: WithHttpTransport() + MapMcp()
+  - [ ] Containerise and deploy to Azure Container Apps
+  - [ ] Add Entra ID auth notes to README
+
+### Day 32 — Sat, 30 Jan — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Explain SOLID with one example from your work." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Advanced graphs** _(Graphs: Dijkstra, Union-Find, MST)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Swim in Rising Water (LC 778)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Advanced graphs** _(Graphs: Dijkstra, Union-Find, MST)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Reconstruct Itinerary (LC 332)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: 2-D dynamic programming** _(Dynamic Programming 2-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Longest Common Subsequence (LC 1143)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · EQ & Resilience · **Quick conclusions: pause practice** _(Emotional Intelligence, Focus & Resilience)_ — quiz 4/5
+  - [ ] Today in every quiz: read all options before choosing
+  - [ ] Note one moment you jumped to a conclusion today
+- **11:30 AM–12:30 PM** · System Design · **Alex Xu Vol 2 · Ch 5: Metrics monitoring and alerting system** _(Message queue & metrics monitoring (Xu V2 Ch 4–5))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Pull vs push collection, time-series DB, downsampling, alert manager
+  - [ ] Compare with Azure Monitor / Prometheus + Grafana
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **12:30 PM–1:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **2:30 PM–4:00 PM** · System Design · **Alex Xu Vol 2 · Ch 4: Distributed message queue** _(Message queue & metrics monitoring (Xu V2 Ch 4–5))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Partitions, segments, consumer groups, offsets, replicas + ISR, ack levels
+  - [ ] Delivery semantics: at-most/at-least/exactly once
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **4:00 PM–5:30 PM** · LLD · **LLD #7: Snake & Ladder, Tic-tac-toe, Chess** _(LLD: Snake & Ladder, Tic-tac-toe, Chess)_ — quiz 4/5
+  - [ ] Snake & Ladder: board, dice strategy, players, turns
+  - [ ] Tic-tac-toe: winner check in O(1); Chess: piece hierarchy + move validation
+  - [ ] Pick one and write full code
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **Azure OpenAI in production** _(Azure OpenAI / Azure AI Foundry)_ — quiz 4/5
+  - [ ] APIM as AI gateway: token limits, load balancing across deployments
+  - [ ] PTU vs pay-as-you-go, handling 429s
+  - [ ] Managed identity end to end
+- **7:30 PM–8:30 PM** · Planning · **Job search #4: follow-ups and new applications** — write ≥150 chars
+  - [ ] Search Staff/Principal roles at global companies (India, remote, relocation)
+  - [ ] Prefer referrals over cold applications
+  - [ ] Update your application list
+  - ✍️ Write what you did in this block: companies, roles, people contacted, next follow-up date.
+
+### Day 33 — Sun, 31 Jan — Sunday: week 5 surprise test & reset (4 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How do you choose a partition key in Cosmos DB?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–8:30 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **8:30 AM–9:30 AM** · Tests · **Week 5 surprise test** — surprise test
+  - [ ] 20 questions from everything you studied this week
+  - [ ] No notes, no phone, one sitting
+  - [ ] Questions are hidden until you start
+- **9:30 AM–10:00 AM** · Tests · **Feedback review: study every wrong answer** — write ≥150 chars
+  - [ ] Open the test feedback page
+  - [ ] Re-read the explanation and your notes for each miss
+  - [ ] Write the corrected idea in your own words
+  - ✍️ For each wrong answer in the surprise test: why you chose it, why the right answer is right, and the rule you will remember.
+- **10:00 AM–11:00 AM** · Spaced Review · **Weak-topic re-study** — quiz 4/5
+  - [ ] The app picks your weakest module of the week
+  - [ ] Re-study it from your notes and the linked resources
+  - [ ] Pass its quiz
+- **11:30 AM–12:00 PM** · EQ & Resilience · **Weekly retrospective** — write ≥150 chars
+  - [ ] Look at your streak, XP and habit points
+  - [ ] Be honest, not harsh
+  - ✍️ What went well this week? What did not? Focus rating (1-10), consistency, heated or impulsive moments and what triggered them, one change for next week.
+- **12:00 PM–12:30 PM** · EQ & Resilience · **Weekly trigger review** — write ≥150 chars
+  - [ ] Open the Journal tab and read 7 days of trigger notes
+  - [ ] Count the days you paused before reacting
+  - [ ] Pick one trigger and one concrete response for next week
+  - ✍️ Read this week’s trigger log and "paused before reacting" checks. Which trigger came up most? What did you do, what will you do next time, and what is your one trigger to work on this week?
+
+---
+
+## Week 6
+
+### Day 34 — Mon, 1 Feb — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Describe an agent you built and how it uses subagents." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Advanced graphs** _(Graphs: Dijkstra, Union-Find, MST)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Alien Dictionary (LC 269)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: 2-D dynamic programming** _(Dynamic Programming 2-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Best Time to Buy and Sell Stock with Cooldown (LC 309)
+  - [ ] Solve: Coin Change II (LC 518)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–11:00 AM** · DSA (C#) · **DSA: 2-D dynamic programming** _(Dynamic Programming 2-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Target Sum (LC 494)
+  - [ ] Solve: Interleaving String (LC 97)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **11:30 AM–1:00 PM** · System Design · **Alex Xu Vol 2 · Ch 6: Ad click event aggregation** _(Ad click aggregation & hotel reservation (Xu V2 Ch 6–7))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Lambda vs Kappa, tumbling/sliding windows, watermarks
+  - [ ] Exactly-once with Kafka + checkpoints, reconciliation
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **1:00 PM–1:30 PM** · AI / Agents / MCP · **Hybrid search + semantic ranker hands-on** _(RAG with Azure AI Search & RAG evaluation)_ — quiz 4/5
+  - [ ] Turn on hybrid (BM25 + vector) for your index
+  - [ ] Add the semantic ranker
+  - [ ] Compare top-3 results for your 5 eval questions
+- **2:30 PM–3:30 PM** · System Design · **Timed system design mock #4** _(mixed System Design)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] 45 minutes, aloud, blank page: payment system, Staff-level depth
+  - [ ] 15 minutes: compare with your notes; write the 2 weakest moments
+- **3:30 PM–4:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **4:30 PM–5:30 PM** · .NET · **ASP.NET Core in production** _(ASP.NET Core: Middleware, DI, Hosting)_ — quiz 4/5
+  - [ ] Resilience handlers for HttpClient
+  - [ ] Rate limiting middleware, health checks
+  - [ ] OpenTelemetry traces and metrics
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **Advanced RAG** _(RAG & Vector Search)_ — quiz 4/5
+  - [ ] Query rewriting, chunk sizes experiment
+  - [ ] Re-ranking and filters
+  - [ ] Measure groundedness on your eval set
+- **7:30 PM–8:30 PM** · Open block · **Your topic** — choose your topic, then quiz or summary
+  - [ ] Choose the topic you prepared
+  - [ ] Study with the book closed for the last 15 minutes: explain it aloud
+  - [ ] Take the quiz, or write a summary if the topic has no question bank
+
+### Day 35 — Tue, 2 Feb — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Explain consistent hashing to a junior engineer." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–8:30 AM** · DSA (C#) · **DSA: 2-D dynamic programming** _(Dynamic Programming 2-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Edit Distance (LC 72)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **8:30 AM–9:30 AM** · DSA (C#) · **DSA: 2-D dynamic programming** _(Dynamic Programming 2-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Longest Increasing Path in a Matrix (LC 329)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:30 AM–10:30 AM** · DSA (C#) · **DSA: 2-D dynamic programming** _(Dynamic Programming 2-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Distinct Subsequences (LC 115)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · English · **Spoken English book: practice #6** — write ≥150 chars
+  - [ ] Record yourself
+  - [ ] Repeat the 3 hardest sentences five times
+  - ✍️ Do one exercise from your Practice Oriented Spoken English book aloud. Write 5 new sentences from it that you could use in an interview.
+- **11:30 AM–12:30 PM** · System Design · **Scaler system design session #5** — write ≥150 chars
+  - [ ] Watch at 1.25× with notes
+  - [ ] Write takeaways in your own words
+  - [ ] Add one diagram to your learning notes
+  - ✍️ Watch one Scaler system design recording (a Vol 2-style problem (geo, queue or aggregation)). Write 3 takeaways, 1 thing that differs from Alex Xu, and 1 question you still have.
+- **12:30 PM–1:30 PM** · System Design · **Alex Xu Vol 2 · Ch 7: Hotel reservation system** _(Ad click aggregation & hotel reservation (Xu V2 Ch 6–7))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Room-type inventory, idempotent reservation, concurrency (optimistic locking / constraints)
+  - [ ] Microservices data consistency: saga
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **2:30 PM–4:00 PM** · LLD · **LLD #8: Logger framework & pub-sub system** _(LLD: Logger framework & pub-sub)_ — quiz 4/5
+  - [ ] Logger: levels, appenders, formatters (Chain of Responsibility + Strategy), thread safety
+  - [ ] Pub-sub: topics, subscribers, delivery guarantees (Observer)
+  - [ ] Core classes in C#
+- **4:00 PM–5:00 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **5:00 PM–5:30 PM** · AI / Agents / MCP · **Claude Agent SDK: custom tools via MCP** _(Claude Agent SDK: agents & subagents)_ — quiz 4/5
+  - [ ] Expose one custom tool through an in-process MCP server
+  - [ ] Allow it in options and call it from a prompt
+  - [ ] Log the tool input/output
+- **6:30 PM–7:30 PM** · Azure · **AZ-900 full practice test #2** _(mixed Azure)_ — quiz 4/5
+  - [ ] Timed practice test
+  - [ ] Review weak areas
+- **7:30 PM–8:30 PM** · Behavioral · **Behavioural mock: 6 stories aloud** _(Behavioral: STAR Stories)_ — quiz 4/5
+  - [ ] Random order, 2 minutes each, recorded
+  - [ ] Rate each 1–5 on clarity and impact
+
+### Day 36 — Wed, 3 Feb — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How would you design a rate limiter? Walk me through it." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: 2-D dynamic programming** _(Dynamic Programming 2-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Burst Balloons (LC 312)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: 2-D dynamic programming** _(Dynamic Programming 2-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Regular Expression Matching (LC 10)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–10:30 AM** · DSA (C#) · **DSA: Bit manipulation, math & geometry** _(Bit manipulation, math & geometry)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pattern: XOR tricks, n & (n-1), bit shifts in C# (>>> vs >>); matrix rotation/spiral, fast power.
+  - [ ] Solve: Single Number (LC 136)
+  - [ ] Solve: Number of 1 Bits (LC 191)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:30 AM–11:00 AM** · English · **English: mock design narration** _(English & Interview Communication)_ — quiz 4/5
+  - [ ] Narrate one Alex Xu design for 5 minutes, recorded
+- **11:30 AM–12:30 PM** · LLD · **Timed LLD mock: extensibility round** _(mixed LLD)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Redo one earlier LLD problem, then add 2 new requirements without rewriting
+- **12:30 PM–1:30 PM** · System Design · **Alex Xu Vol 2 · Ch 8: Distributed email service** _(Distributed email & S3-like storage (Xu V2 Ch 8–9))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] SMTP/IMAP, metadata DB (Bigtable-style), search, deliverability (SPF/DKIM/DMARC)
+  - [ ] Scalability and availability choices
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **2:30 PM–4:00 PM** · LLD · **LLD #9: Library or hotel management** _(LLD: Movie, library & hotel booking)_ — quiz 4/5
+  - [ ] Pick one: library (books, members, loans, fines) or hotel (rooms, bookings, billing)
+  - [ ] Class diagram + key flows
+  - [ ] Code the booking/loan flow with concurrency in mind
+- **4:00 PM–5:00 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **5:00 PM–5:30 PM** · AI / Agents / MCP · **Claude Agent SDK: subagents** _(Claude Agent SDK: agents & subagents)_ — quiz 4/5
+  - [ ] Define 2 subagents (e.g. policy-checker, reviewer) with their own prompts and tools
+  - [ ] Let the main agent delegate to them
+  - [ ] Compare with your SK multi-agent Project 3
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **Build an agent loop from scratch** _(AI Agents: Patterns & Multi-Agent)_ — quiz 4/5
+  - [ ] No framework: call the chat API, parse tool calls, execute, loop
+  - [ ] Add max-iterations and a token budget
+  - [ ] Compare with Semantic Kernel
+- **7:30 PM–8:30 PM** · Behavioral · **Staff-level round: influence and ambiguity** _(Leadership, Conflict & the "Why did you leave?" Answer)_ — quiz 4/5
+  - [ ] 3 stories: cross-team influence, unclear problem, saying no
+  - [ ] Aloud, 3 minutes each, recorded
+
+### Day 37 — Thu, 4 Feb — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Describe a design pattern you used in production and why." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **Timed set: everything up to 2-D DP** _(mixed DSA (C#))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pick 2 unseen mediums from the patterns so far (LeetCode problem list, random order)
+  - [ ] 25 minutes each, talk aloud as in an interview, no hints
+  - [ ] Write: pattern spotted, mistakes, time taken
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Bit manipulation, math & geometry** _(Bit manipulation, math & geometry)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Counting Bits (LC 338)
+  - [ ] Solve: Reverse Bits (LC 190)
+  - [ ] Solve: Missing Number (LC 268)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–11:00 AM** · System Design · **Alex Xu Vol 2 · Ch 10: Real-time gaming leaderboard** _(Real-time gaming leaderboard (Xu V2 Ch 10))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Redis sorted sets (ZADD/ZREVRANGE), sharding beyond one node
+  - [ ] NoSQL alternative and tie-breaking
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **11:30 AM–12:00 PM** · DSA (C#) · **DSA: Bit manipulation, math & geometry** _(Bit manipulation, math & geometry)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Sum of Two Integers (LC 371)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **12:00 PM–1:30 PM** · System Design · **Alex Xu Vol 2 · Ch 9: S3-like object storage** _(Distributed email & S3-like storage (Xu V2 Ch 8–9))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Data store vs metadata store, placement service, erasure coding vs replication
+  - [ ] Multipart upload, versioning, garbage collection
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **2:30 PM–3:30 PM** · Microservices · **Microservices mock interview** _(mixed Microservices)_ — quiz 4/5
+  - [ ] Answer aloud: boundaries, consistency, failure handling, observability
+  - [ ] Defend one decision against 3 follow-up questions
+- **3:30 PM–4:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **4:30 PM–5:30 PM** · Azure · **Well-Architected review of your Azure design** _(Azure Well-Architected Framework)_ — quiz 4/5
+  - [ ] Review your insurance SaaS design against the 5 pillars
+  - [ ] List 3 improvements
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **Evals in CI** _(AI Evals, Safety, Cost)_ — quiz 4/5
+  - [ ] Run your eval set from a script; fail if score drops
+  - [ ] Add LLM-as-judge with a rubric
+  - [ ] Track cost per run
+- **7:30 PM–8:30 PM** · Open block · **Your topic** — choose your topic, then quiz or summary
+  - [ ] Choose the topic you prepared
+  - [ ] Study with the book closed for the last 15 minutes: explain it aloud
+  - [ ] Take the quiz, or write a summary if the topic has no question bank
+
+### Day 38 — Fri, 5 Feb — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How do you approach a coding problem you have never seen?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Bit manipulation, math & geometry** _(Bit manipulation, math & geometry)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Reverse Integer (LC 7)
+  - [ ] Solve: Happy Number (LC 202)
+  - [ ] Solve: Plus One (LC 66)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **DSA: Bit manipulation, math & geometry** _(Bit manipulation, math & geometry)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Rotate Image (LC 48)
+  - [ ] Solve: Spiral Matrix (LC 54)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **10:00 AM–11:00 AM** · DSA (C#) · **DSA: Bit manipulation, math & geometry** _(Bit manipulation, math & geometry)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Set Matrix Zeroes (LC 73)
+  - [ ] Solve: Pow(x, n) (LC 50)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **11:30 AM–12:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **12:30 PM–1:30 PM** · Planning · **Job search #5: interview calendar and compensation research** — write ≥150 chars
+  - [ ] Search Staff/Principal roles at global companies (India, remote, relocation)
+  - [ ] Prefer referrals over cold applications
+  - [ ] Update your application list
+  - ✍️ Write what you did in this block: companies, roles, people contacted, next follow-up date.
+- **2:30 PM–4:00 PM** · LLD · **Case study #3 (your experience): document ingestion pipeline** _(LLD case studies: insurance (claims, rating, documents))_ — quiz 4/5
+  - [ ] Pick the matching project from your STAR scenarios: document upload / OCR / processing or an integration pipeline you built
+  - [ ] Ask Claude: "Act as an LLD interviewer. Here is a system I built: <your summary>. Ask me 5 clarifying questions, then let me design the classes, then critique my design." Answer every question yourself first
+  - [ ] Write requirements → entities → class diagram → key interfaces → core code (C#)
+  - [ ] Note which patterns you used and one thing you would design differently today
+- **4:00 PM–5:30 PM** · System Design · **Alex Xu Vol 2 · Ch 11: Payment system** _(Payment system & digital wallet (Xu V2 Ch 11–12))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Pay-in/pay-out flow, PSP integration, ledger (double-entry), wallet
+  - [ ] Idempotency, retries, reconciliation, exactly-once illusions
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **6:30 PM–7:30 PM** · Courses & Projects · **Publish & share your work** — write ≥150 chars
+  - ✍️ Make the AI project repos presentable (README, diagram, demo). Draft a LinkedIn post about what you built and learned. Paste the draft here.
+- **7:30 PM–8:30 PM** · Behavioral · **Staff behaviours & negotiation** _(Leadership, Conflict & the "Why did you leave?" Answer)_ — quiz 4/5
+  - [ ] Influence, mentoring, delivering bad news
+  - [ ] Prepare your salary-negotiation notes (range, total comp, walk-away)
+
+### Day 39 — Sat, 6 Feb — Your study day (10 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Tell me about a time you improved a team process." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **DSA: Bit manipulation, math & geometry** _(Bit manipulation, math & geometry)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Multiply Strings (LC 43)
+  - [ ] Solve: Detect Squares (LC 2013)
+  - [ ] Note the pattern + time/space complexity for each problem
+- **9:00 AM–10:00 AM** · DSA (C#) · **Hard problem (beyond NeetCode 150)** _(Dynamic Programming 2-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Maximal Rectangle (LC 85) — 45 minutes before looking at hints
+  - [ ] Write the brute force first, then optimise
+  - [ ] Write time/space complexity and the key insight in your notes
+- **10:00 AM–11:00 AM** · System Design · **Alex Xu Vol 2 · Ch 12: Digital wallet** _(Payment system & digital wallet (Xu V2 Ch 11–12))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Balance transfer at 1M TPS: distributed transactions (2PC, TC/C, saga) vs event sourcing
+  - [ ] Reproducibility and audit
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **11:30 AM–12:30 PM** · System Design · **Scaler system design session #6** — write ≥150 chars
+  - [ ] Watch at 1.25× with notes
+  - [ ] Write takeaways in your own words
+  - [ ] Add one diagram to your learning notes
+  - ✍️ Watch one Scaler system design recording (any remaining session). Write 3 takeaways, 1 thing that differs from Alex Xu, and 1 question you still have.
+- **12:30 PM–1:30 PM** · System Design · **Timed system design mock #5** _(mixed System Design)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] 45 minutes, aloud, blank page: an ambiguous prompt: "make our platform multi-region"
+  - [ ] 15 minutes: compare with your notes; write the 2 weakest moments
+- **2:30 PM–4:00 PM** · System Design · **Alex Xu Vol 2 · Ch 13: Stock exchange** _(Stock exchange (Xu V2 Ch 13))_ — quiz 4/5
+  - [ ] Read the chapter once, then close the book
+  - [ ] Order book, matching engine, sequencer, market data publisher
+  - [ ] Low-latency design: single host, mmap, event sourcing; fairness
+  - [ ] Draw the final design from memory (boxes + arrows), then compare with the book
+- **4:00 PM–5:00 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **5:00 PM–5:30 PM** · English · **English: stakeholder update** _(English & Interview Communication)_ — quiz 4/5
+  - [ ] Write a 5-line status update with risk and ask
+  - [ ] Read aloud
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **MCP revision & extension** _(Model Context Protocol (MCP) Concepts)_ — quiz 4/5
+  - [ ] Explain MCP architecture aloud in 3 minutes
+  - [ ] Add one more tool to your server
+- **7:30 PM–8:00 PM** · English · **Spoken English book: practice #7** — write ≥150 chars
+  - [ ] Record yourself
+  - [ ] Repeat the 3 hardest sentences five times
+  - ✍️ Do one exercise from your Practice Oriented Spoken English book aloud. Write 5 new sentences from it that you could use in an interview.
+- **8:00 PM–8:30 PM** · EQ & Resilience · **Resilience: rejection plan** _(Emotional Intelligence, Focus & Resilience)_ — quiz 4/5
+  - [ ] Write what you will do after a rejection (24-hour rule)
+  - [ ] Re-read your evidence log
+
+### Day 40 — Sun, 7 Feb — Sunday: week 6 surprise test & reset (4 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How would you explain Kafka to a product manager?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–8:30 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **8:30 AM–9:30 AM** · Tests · **Week 6 surprise test** — surprise test
+  - [ ] 20 questions from everything you studied this week
+  - [ ] No notes, no phone, one sitting
+  - [ ] Questions are hidden until you start
+- **9:30 AM–10:00 AM** · Tests · **Feedback review: study every wrong answer** — write ≥150 chars
+  - [ ] Open the test feedback page
+  - [ ] Re-read the explanation and your notes for each miss
+  - [ ] Write the corrected idea in your own words
+  - ✍️ For each wrong answer in the surprise test: why you chose it, why the right answer is right, and the rule you will remember.
+- **10:00 AM–11:00 AM** · Spaced Review · **Weak-topic re-study** — quiz 4/5
+  - [ ] The app picks your weakest module of the week
+  - [ ] Re-study it from your notes and the linked resources
+  - [ ] Pass its quiz
+- **11:30 AM–12:00 PM** · EQ & Resilience · **Weekly retrospective** — write ≥150 chars
+  - [ ] Look at your streak, XP and habit points
+  - [ ] Be honest, not harsh
+  - ✍️ What went well this week? What did not? Focus rating (1-10), consistency, heated or impulsive moments and what triggered them, one change for next week.
+- **12:00 PM–12:30 PM** · EQ & Resilience · **Weekly trigger review** — write ≥150 chars
+  - [ ] Open the Journal tab and read 7 days of trigger notes
+  - [ ] Count the days you paused before reacting
+  - [ ] Pick one trigger and one concrete response for next week
+  - ✍️ Read this week’s trigger log and "paused before reacting" checks. Which trigger came up most? What did you do, what will you do next time, and what is your one trigger to work on this week?
+
+---
+
+## Final review & assessment
+
+### Day 41 — Mon, 8 Feb — Your study day (9 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "What makes a good code review?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · DSA (C#) · **Hard problem (beyond NeetCode 150)** _(Linked Lists)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: LFU Cache (LC 460) — 45 minutes before looking at hints
+  - [ ] Write the brute force first, then optimise
+  - [ ] Write time/space complexity and the key insight in your notes
+- **9:00 AM–10:00 AM** · DSA (C#) · **Hard problem (beyond NeetCode 150)** _(Graphs: BFS, DFS, Topological Sort)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Bus Routes (LC 815) — 45 minutes before looking at hints
+  - [ ] Write the brute force first, then optimise
+  - [ ] Write time/space complexity and the key insight in your notes
+- **10:00 AM–11:00 AM** · DSA (C#) · **Hard problem (beyond NeetCode 150)** _(Dynamic Programming 1-D)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Maximum Profit in Job Scheduling (LC 1235) — 45 minutes before looking at hints
+  - [ ] Write the brute force first, then optimise
+  - [ ] Write time/space complexity and the key insight in your notes
+- **11:30 AM–12:30 PM** · System Design · **Write a design doc + ADR** _(Staff-Level Design: Trade-offs & Leadership)_ — quiz 4/5
+  - [ ] 1-page design doc for one of your AI projects: context, goals/non-goals, options, decision, risks, rollout
+  - [ ] Add an ADR for one key decision
+- **12:30 PM–1:30 PM** · LLD · **LLD from memory: parking lot or Splitwise in 40 min** _(mixed LLD)_ — quiz 4/5
+  - [ ] Redo one LLD case without notes in 40 minutes
+  - [ ] Compare with your earlier version
+- **2:30 PM–3:30 PM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **3:30 PM–4:30 PM** · AI / Agents / MCP · **Claude Agent SDK + your C# MCP server** _(Claude Agent SDK: agents & subagents)_ — quiz 4/5
+  - [ ] Connect your C# MCP server (Project 2) to an Agent SDK agent
+  - [ ] Orchestrator + 2 subagents run claims triage end to end
+  - [ ] Add the result to your Project 3 README
+- **4:30 PM–5:30 PM** · .NET · **.NET mock Q&A** _(mixed .NET)_ — quiz 4/5
+  - [ ] 20 rapid questions across runtime, async, ASP.NET Core, EF Core
+  - [ ] Answer aloud; note gaps
+- **6:30 PM–7:30 PM** · AI / Agents / MCP · **RAG evaluation & failure modes** _(RAG with Azure AI Search & RAG evaluation)_ — quiz 4/5
+  - [ ] Measure recall@k and groundedness on your eval set
+  - [ ] Fix one retrieval failure (chunking, hybrid, filters)
+  - [ ] Write results in your Project 1 README
+
+### Day 42 — Tue, 9 Feb — Review & mock day 1: DSA, LLD & patterns (8 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How do you decide what not to build?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **9:00 AM–10:00 AM** · DSA (C#) · **Hard problems (beyond NeetCode 150)** _(mixed DSA (C#))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: First Missing Positive (LC 41)
+  - [ ] Solve: Longest Valid Parentheses (LC 32)
+  - [ ] 30 minutes each; write the key insight
+- **10:00 AM–11:00 AM** · DSA (C#) · **DSA mock: 2 unseen problems timed** _(mixed DSA (C#))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] 2 mediums, 25 minutes each, talk aloud
+  - [ ] Self-review: pattern, bugs, time
+- **11:30 AM–12:30 PM** · LLD · **LLD mock: unseen problem** _(mixed LLD)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Pick: food delivery, ride booking or online auction
+  - [ ] 45 minutes: requirements → classes → code → patterns
+- **12:30 PM–1:30 PM** · Principles & Patterns · **Sweep: Principles & Patterns (Head First)** _(mixed Principles & Patterns)_ — quiz 4/5
+  - [ ] List every module of this track from memory
+  - [ ] Open your learning-notes files for the track and fill gaps
+  - [ ] Take the mixed quiz
+- **2:30 PM–3:00 PM** · LLD · **Sweep: LLD** _(mixed LLD)_ — quiz 4/5
+  - [ ] List every module of this track from memory
+  - [ ] Open your learning-notes files for the track and fill gaps
+  - [ ] Take the mixed quiz
+- **3:00 PM–3:30 PM** · DSA (C#) · **Sweep: DSA patterns** _(mixed DSA (C#))_ — quiz 4/5
+  - [ ] List every module of this track from memory
+  - [ ] Open your learning-notes files for the track and fill gaps
+  - [ ] Take the mixed quiz
+- **3:30 PM–4:00 PM** · English · **Sweep: English** _(mixed English)_ — quiz 4/5
+  - [ ] List every module of this track from memory
+  - [ ] Open your learning-notes files for the track and fill gaps
+  - [ ] Take the mixed quiz
+- **4:00 PM–4:30 PM** · EQ & Resilience · **Sweep: EQ & Resilience** _(mixed EQ & Resilience)_ — quiz 4/5
+  - [ ] List every module of this track from memory
+  - [ ] Open your learning-notes files for the track and fill gaps
+  - [ ] Take the mixed quiz
+- **4:30 PM–5:30 PM** · Planning · **Job-search plan: applications & referrals** — write ≥150 chars
+  - ✍️ Based on your data so far: what is strong, what is weak, which 10 companies come next, who can refer you, and your application schedule for the next 2 weeks.
+
+### Day 43 — Wed, 10 Feb — Review & mock day 2: system design, AI, .NET & cloud (8 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "How would you design a payment system that never pays twice?" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **9:00 AM–10:00 AM** · DSA (C#) · **Hard problems (beyond NeetCode 150)** _(mixed DSA (C#))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Solve: Basic Calculator (LC 224)
+  - [ ] Solve: Split Array Largest Sum (LC 410)
+  - [ ] 30 minutes each; write the key insight
+- **10:00 AM–11:00 AM** · System Design · **SD mock: ambiguous Staff-level prompt** _(mixed System Design)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] "Our claims platform is slow and costly — fix it" — drive the problem, or pick an unseen one (ride-hailing, ticketing, distributed cron)
+  - [ ] Prioritise, phase the plan, define metrics; self-review against your checklist
+- **11:30 AM–12:30 PM** · AI / Agents / MCP · **AI round: walk through your 3 projects** _(mixed AI / Agents / MCP)_ — quiz 4/5
+  - [ ] Demo each project like an interview
+  - [ ] Answer follow-ups on trade-offs, cost, evals
+- **12:30 PM–1:30 PM** · .NET · **.NET & Azure round** _(mixed .NET)_ — quiz 4/5
+  - [ ] Rapid questions + one Azure design explained end to end
+- **2:30 PM–3:30 PM** · Microservices · **Microservices round** _(mixed Microservices)_ — quiz 4/5
+  - [ ] Design the claims payout flow across 4 services
+  - [ ] Failure drill: broker down, duplicate message, slow dependency
+- **3:30 PM–4:30 PM** · System Design · **Sweep: System Design (Alex Xu Vol 1 + 2)** _(mixed System Design)_ — quiz 4/5
+  - [ ] List every module of this track from memory
+  - [ ] Open your learning-notes files for the track and fill gaps
+  - [ ] Take the mixed quiz
+- **4:30 PM–5:30 PM** · Azure · **Sweep: Azure** _(mixed Azure)_ — quiz 4/5
+  - [ ] List every module of this track from memory
+  - [ ] Open your learning-notes files for the track and fill gaps
+  - [ ] Take the mixed quiz
+
+### Day 44 — Thu, 11 Feb — Review & mock day 3: full interview loop (8 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "What questions do you have for us? (ask 3 strong questions)" — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–9:00 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **9:00 AM–10:00 AM** · DSA (C#) · **Loop: DSA round** _(mixed DSA (C#))_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] 2 unseen problems, 45 minutes, talk aloud
+- **10:00 AM–11:00 AM** · System Design · **Loop: system design round** _(mixed System Design)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Unseen problem, 45 minutes + review
+- **11:30 AM–12:30 PM** · LLD · **Loop: LLD round** _(mixed LLD)_ — quiz 4/5
+  - [ ] Before solving: write 3 clarifying questions + 2 possible approaches (no jumping to a conclusion)
+  - [ ] Unseen problem, 45 minutes + code
+- **12:30 PM–1:30 PM** · Behavioral · **Loop: behavioural round** _(mixed Behavioral)_ — quiz 4/5
+  - [ ] Hiring-manager style, 45 minutes, recorded
+  - [ ] Include: why you left, biggest impact, failure, conflict
+- **2:30 PM–3:00 PM** · AI / Agents / MCP · **Sweep: AI / Agents / MCP / RAG** _(mixed AI / Agents / MCP)_ — quiz 4/5
+  - [ ] List every module of this track from memory
+  - [ ] Open your learning-notes files for the track and fill gaps
+  - [ ] Take the mixed quiz
+- **3:00 PM–3:30 PM** · .NET · **Sweep: .NET** _(mixed .NET)_ — quiz 4/5
+  - [ ] List every module of this track from memory
+  - [ ] Open your learning-notes files for the track and fill gaps
+  - [ ] Take the mixed quiz
+- **3:30 PM–4:00 PM** · Behavioral · **Sweep: Behavioural** _(mixed Behavioral)_ — quiz 4/5
+  - [ ] List every module of this track from memory
+  - [ ] Open your learning-notes files for the track and fill gaps
+  - [ ] Take the mixed quiz
+- **4:00 PM–4:30 PM** · Microservices · **Sweep: Microservices** _(mixed Microservices)_ — quiz 4/5
+  - [ ] List every module of this track from memory
+  - [ ] Open your learning-notes files for the track and fill gaps
+  - [ ] Take the mixed quiz
+- **4:30 PM–5:00 PM** · EQ & Resilience · **Interview-day routine** _(Emotional Intelligence, Focus & Resilience)_ — quiz 4/5
+  - [ ] Write your interview-day routine: sleep, water, breathing, warm-up problem
+- **5:00 PM–5:30 PM** · Planning · **Loop debrief** — write ≥150 chars
+  - ✍️ For each round today: score yourself 1–5, the biggest gap, and the one fix you will practise next.
+
+### Day 45 — Fri, 12 Feb — Final assessment & the road ahead (5 h)
+
+- **7:40 AM–8:00 AM** · Daily warm-up · **Warm-up: spoken English (15 min) + plan the day (5 min)** — write ≥150 chars
+  - [ ] Record a 2-min answer to today’s question, play back, rate yourself
+  - [ ] Read aloud for 5 min (an article or book)
+  - [ ] Write today’s 3 priorities
+  - ✍️ Speaking: answer aloud "Explain how you would migrate a monolith to microservices safely." — record 2 minutes, play it back, rate fluency, fillers and clarity (1–5), then read aloud for 5 minutes. Plan: write today’s 3 most important blocks. Write your ratings, one phrase to improve and your 3 priorities here.
+- **8:00 AM–8:30 AM** · Spaced Review · **Spaced review (1-3-7-14-30)** — quiz 4/5
+  - [ ] Close notes. Write yesterday’s key ideas from memory, then each due topic’s 3 key ideas (active recall)
+  - [ ] Open notes, correct what you missed in a different colour
+  - [ ] Take the review quiz
+- **8:30 AM–9:30 AM** · Tests · **Final assessment (40 questions)** — final assessment
+  - [ ] 40 questions from all 45 days
+  - [ ] One sitting, no notes
+  - [ ] Detailed feedback in the Tests tab
+- **9:30 AM–10:30 AM** · Tests · **Final feedback review** — write ≥150 chars
+  - ✍️ Go through every wrong answer of the final assessment. Write the corrected idea in your own words.
+- **10:30 AM–11:00 AM** · EQ & Resilience · **Gratitude & reset** _(Emotional Intelligence, Focus & Resilience)_ — quiz 4/5
+  - [ ] Write 5 things you are grateful for from these 45 days
+  - [ ] Celebrate — you earned it
+- **11:30 AM–12:30 PM** · Courses & Projects · **Resume & portfolio update** — write ≥150 chars
+  - ✍️ Update your resume and LinkedIn with: AI projects, MCP server, Staff-level impact bullets with numbers. Paste your 3 best bullets here.
+- **12:30 PM–1:30 PM** · Planning · **45-day retrospective & next steps** — write ≥150 chars
+  - ✍️ What changed in 45 days (skills, habits, focus, calm, confidence, English)? Your application plan, revision routine and next learning goals.

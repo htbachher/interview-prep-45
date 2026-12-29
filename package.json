@@ -1,0 +1,28 @@
+{
+  "name": "interview-prep-45",
+  "version": "1.0.0",
+  "description": "45-day interview prep tracker: quiz-gated tasks, spaced repetition, weekly tests, habits, cross-device sync",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "node scripts/validate.ts",
+    "roadmap": "node scripts/gen-roadmap.ts",
+    "test": "node --test tests/"
+  },
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "private": true
+}
